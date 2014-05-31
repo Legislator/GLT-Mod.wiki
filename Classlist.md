@@ -1,11 +1,12 @@
 Index
 -----
 1.  [Compositions](#items-electronics)
+2.  [Items Main] (#items-main)
   
 Compositions
------------------
+------------
 Path to File                       | Name                           | Contains objects of
---------------                     | ----------                     | -----------
+------------                       | ----                           | -------------------
 \glt_survive\glt_compositions\     | glt_anti-air                   | All in Arma 
 \glt_survive\glt_compositions\     | glt_anti-air_tropentarn        | All in Arma 
 \glt_survive\glt_compositions\     | glt_anti-air_a3                | Arma 3 
@@ -33,6 +34,10 @@ Path to File                       | Name                           | Contains o
 \glt_survive\glt_compositions\     | glt_weapon_store_a3            | Arma 3 
 \glt_survive\glt_compositions\     | glt_weapon_store_a3_tropentarn | Arma 3 
 
-
-
+Items Main
+----------
+Path to File          | cfgVehicles    
+------------          | -----------                     
+\glt_items\           | GLT_Clothing_Box
+\glt_items\           | GLT_Headgear_Box
 
