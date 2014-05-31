@@ -3,10 +3,16 @@ Index
 1.  [Compositions](#items-electronics)
 2.  [Items Main] (#items-main)
 3.  [Items Camping](#items-camping)
-4.  [Items Electronics](#items-electronics)
-5.  [Items Mechanical](#items-mechanical)
-6.  [Backpacks Civil] (#backpacks-civil)
-7.  [Heads] (#heads)
+4.  [Items Dead](#items-dead)
+5.  [Items Electronics](#items-electronics)
+6.  [Items Food](#items-food)
+7.  [Items Mechanic](#items-mechanic)
+8.  [Items Medic](#items-medic)
+9.  [Items Money](#items-money)
+10.  [Items Office](#items-office)
+11.  [Items Tools](#items-tools)
+12.  [Backpacks Civil] (#backpacks-civil)
+13.  [Heads] (#heads)
 
 Compositions
 ------------
@@ -73,6 +79,14 @@ GLT_Item_Tent_Folded               | GLT_Item_Tent_Folded_Obj
 GLT_Item_Tent_A_Folded             | GLT_Item_Tent_A_Folded_Obj
 GLT_Item_WoodPile                  | GLT_Item_WoodPile_Obj
 
+Items Dead
+----------
+Path to Config: \glt_items\glt_items_dead\
+
+CfgWeapons                         | cfgVehicles
+----------                         | -----------
+GLT_Item_Skull                     | GLT_Item_Skull_Obj
+
 Items Electronics
 -----------------
 Path to Config: \glt_items\glt_items_electronic\
@@ -97,6 +111,60 @@ GLT_Item_SatPhone                  | GLT_Item_SatPhone_Obj
 GLT_Item_SatPhone_Damaged          | GLT_Item_SatPhone_Damaged_Obj
 GLT_Item_Survival_Radio            | GLT_Item_Survival_Radio_Obj
 
+Items Food
+----------
+Path to Config: \glt_items\glt_items_food\
+
+CfgWeapons                         | cfgVehicles
+----------                         | -----------
+GLT_Item_BakedBeans                | GLT_Item_BakedBeans_Obj
+GLT_Item_BakedBeans_50_Empty       | GLT_Item_BakedBeans_50_Empty_Obj
+GLT_Item_BakedBeans_Empty          | GLT_Item_BakedBeans_Empty_Obj
+GLT_Item_BottlePlastic1            | GLT_Item_BottlePlastic1_Obj
+GLT_Item_BottlePlastic1_50_Empty   | GLT_Item_BottlePlastic1_50_Empty_Obj
+GLT_Item_BottlePlastic1_Empty      | GLT_Item_BottlePlastic1_Empty_Obj
+GLT_Item_BottlePlastic2            | GLT_Item_BottlePlastic2_Obj
+GLT_Item_BottlePlastic2_50_Empty   | GLT_Item_BottlePlastic2_50_Empty_Obj
+GLT_Item_BottlePlastic2_Empty      | GLT_Item_BottlePlastic2_Empty_Obj
+GLT_Item_Can_Dented                | GLT_Item_Can_Dented_Obj
+GLT_Item_Can_Rusty                 | GLT_Item_Can_Rusty_Obj
+GLT_Item_Can1                      | GLT_Item_Can1_Obj
+GLT_Item_Can2                      | GLT_Item_Can2_Obj
+GLT_Item_Can3                      | GLT_Item_Can3_Obj
+GLT_Item_Canteen                   | GLT_Item_Canteen_Obj
+GLT_Item_Canteen_50_Empty          | GLT_Item_Canteen_50_Empty_Obj
+GLT_Item_Canteen_Empty             | GLT_Item_Canteen_Empty_Obj
+GLT_Item_Catshark                  | GLT_Item_Catshark_Obj
+GLT_Item_Catshark_50_Empty         | GLT_Item_Catshark_50_Empty_Obj
+GLT_Item_Catshark_Empty            | GLT_Item_Catshark_Empty_Obj
+GLT_Item_CerealsBox                | GLT_Item_CerealsBox_Obj
+GLT_Item_CerealsBox_25_Empty       | GLT_Item_CerealsBox_25_Empty_Obj
+GLT_Item_CerealsBox_50_Empty       | GLT_Item_CerealsBox_50_Empty_Obj
+GLT_Item_CerealsBox_75_Empty       | GLT_Item_CerealsBox_75_Empty_Obj
+GLT_Item_CerealsBox_Empty          | GLT_Item_CerealsBox_Empty_Obj
+GLT_Item_Mackerel                  | GLT_Item_Mackerel_Obj
+GLT_Item_Mackerel_Empty            | GLT_Item_Mackerel_Empty_Obj
+GLT_Item_Meat_Raw                  | GLT_Item_Meat_Raw_Obj
+GLT_Item_Mullet                    | GLT_Item_Mullet_Obj
+GLT_Item_Mullet_Empty              | GLT_Item_Mullet_Empty_Obj
+GLT_Item_Ornate                    | GLT_Item_Ornate_Obj
+GLT_Item_Ornate_Empty              | GLT_Item_Ornate_Empty_Obj
+GLT_Item_PowderedMilk              | GLT_Item_PowderedMilk_Obj
+GLT_Item_RiceBox                   | GLT_Item_RiceBox_Obj
+GLT_Item_RiceBox_25_Empty          | GLT_Item_RiceBox_25_Empty_Obj
+GLT_Item_RiceBox_50_Empty          | GLT_Item_RiceBox_50_Empty_Obj
+GLT_Item_RiceBox_75_Empty          | GLT_Item_RiceBox_75_Empty_Obj
+GLT_Item_Salema                    | GLT_Item_Salema_Obj
+GLT_Item_Salema_Empty              | GLT_Item_Salema_Empty_Obj
+GLT_Item_TacticalBacon             | GLT_Item_TacticalBacon_Obj
+GLT_Item_TacticalBacon_50_Empty    | GLT_Item_TacticalBacon_50_Empty_Obj
+GLT_Item_TacticalBacon_Empty       | GLT_Item_TacticalBacon_Empty_Obj
+GLT_Item_TinContainer              | GLT_Item_TinContainer_Obj
+GLT_Item_TinContainer_Empty        | GLT_Item_TinContainer_Empty_Obj
+GLT_Item_Tuna                      | GLT_Item_Tuna_Obj
+GLT_Item_Tuna_50_Empty             | GLT_Item_Tuna_50_Empty_Obj
+GLT_Item_Tuna_Empty                | GLT_Item_Tuna_Empty_Obj
+
 Items Mechanical
 -----------------
 Path to Config: \glt_items\glt_items_mechanic\
@@ -109,6 +177,59 @@ GLT_Item_Car_Glass_Big             | GLT_Item_Car_Glass_Big_Obj
 GLT_Item_Car_Glass_Small           | GLT_Item_Car_Glass_Small_Obj
 GLT_Item_JunkPile                  | GLT_Item_JunkPile_Obj
 GLT_Item_Tyre                      | GLT_Item_Tyre_Obj
+
+Items Medic
+-----------
+Path to Config: \glt_items\glt_items_medic\
+
+CfgWeapons                          | cfgVehicles
+----------                          | -----------
+GLT_Item_Antibiotic                 | GLT_Item_Antibiotic_Obj
+GLT_Item_Bandage                    | GLT_Item_Bandage_Obj
+GLT_Item_Bloodbag                   | GLT_Item_Bloodbag_Obj
+GLT_Item_Bloodbag_Damaged           | GLT_Item_Bloodbag_Damaged_Obj
+GLT_Item_Bloodbag_Empty             | GLT_Item_Bloodbag_Empty_Obj
+GLT_Item_Bloodbag_Empty_Damaged     | GLT_Item_Bloodbag_Empty_Damaged_Obj
+GLT_Item_Defibrillator              | GLT_Item_Defibrillator_Obj
+GLT_Item_DisinfectantSpray          | GLT_Item_DisinfectantSpray_Obj
+GLT_Item_DisinfectantSpray_25_Empty | GLT_Item_DisinfectantSpray_25_Empty_Obj
+GLT_Item_DisinfectantSpray_50_Empty | GLT_Item_DisinfectantSpray_50_Empty_Obj
+GLT_Item_DisinfectantSpray_75_Empty | GLT_Item_DisinfectantSpray_75_Empty_Obj
+GLT_Item_DisinfectantSpray_Empty    | GLT_Item_DisinfectantSpray_Empty_Obj
+GLT_Item_Epinephrine                | GLT_Item_Epinephrine_Obj
+GLT_Item_Heatpack                   | GLT_Item_Heatpack_Obj
+GLT_Item_Morphine                   | GLT_Item_Morphine_Obj
+GLT_Item_Painkillers                | GLT_Item_Painkillers_Obj
+GLT_Item_VitaminBottle              | GLT_Item_VitaminBottle_Obj
+GLT_Item_WaterPurificationTablets   | GLT_Item_WaterPurificationTablets_Obj
+
+Items Money
+-----------
+Path to Config: \glt_items\glt_items_money\
+
+CfgWeapons                          | cfgVehicles
+----------                          | -----------
+GLT_Item_MoneyStack                 | GLT_Item_MoneyStack_Obj
+
+Items Office
+------------
+Path to Config: \glt_items\glt_items_office\
+
+CfgWeapons                          | cfgVehicles
+----------                          | -----------
+GLT_Item_File_Photos                | GLT_Item_File_Photos_Obj
+
+Items Tools
+-----------
+Path to Config: \glt_items\glt_items_tools\
+
+CfgWeapons                          | cfgVehicles
+----------                          | -----------
+GLT_Item_Axe                        | GLT_Item_Axe_Obj
+GLT_Item_Axe_Fire                   | GLT_Item_Axe_Fire_Obj
+GLT_Item_Butane_Canister            | GLT_Item_Butane_Canister_Obj
+GLT_Item_Butane_Canister_Torch      | GLT_Item_Butane_Canister_Torch_Obj
+GLT_Item_Butane_Can_Opener          | GLT_Item_Butane_Can_Opener_Obj
 
 Backpacks Civil
 ---------------
