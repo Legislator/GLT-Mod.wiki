@@ -217,7 +217,19 @@ Path to Config: \glt_items\glt_items_office\
 
 CfgWeapons                          | cfgVehicles
 ----------                          | -----------
+GLT_Item_File1                      | GLT_Item_File1_Obj
+GLT_Item_File2                      | GLT_Item_File2_Obj
 GLT_Item_File_Photos                | GLT_Item_File_Photos_Obj
+GLT_Item_Map_Photos                 | GLT_Item_Map_Obj
+GLT_Item_Map_Unfolded_Photos        | GLT_Item_Map_Unfolded_Obj
+GLT_Item_Notepad_Photos             | GLT_Item_Notepad_Obj
+GLT_Item_Pen_and_Pencils            | GLT_Item_Pen_and_Pencils_Obj
+GLT_Item_Pen_Black                  | GLT_Item_Pen_Black_Obj
+GLT_Item_Pen_Red                    | GLT_Item_Pen_Red_Obj
+GLT_Item_Pencil_Blue                | GLT_Item_Pencil_Blue_Obj
+GLT_Item_Pencil_Green               | GLT_Item_Pencil_Green_Obj
+GLT_Item_Pencil_Yellow              | GLT_Item_Pencil_Yellow_Obj
+GLT_Item_Photos                     | GLT_Item_Photos_Obj
 
 Items Tools
 -----------
