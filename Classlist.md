@@ -12,7 +12,8 @@ Index
 10.  [Items Office](#items-office)
 11.  [Items Tools](#items-tools)
 12.  [Backpacks Civil] (#backpacks-civil)
-13.  [Heads] (#heads)
+13.  [Backpacks GLT Flecktarn] (#backpacks-glt-flecktarn)
+14.  [Heads] (#heads)
 
 Compositions
 ------------
@@ -276,6 +277,43 @@ GLT_Bergen_Violet               |
 GLT_Bergen_Violet_Damaged       |
 GLT_Bergen_Yellow               |
 GLT_Bergen_Yellow_Damaged       |
+
+Backpacks GLT Flecktarn
+-----------------------
+Path to File: \glt_items_backpacks_glt_flecktarn\
+
+cfgVehicles                     |
+-----------                     |
+GLT_Assaultpack_Exp_Flecktarn   |
+GLT_Assaultpack_Flecktarn       |
+GLT_Assaultpack_Flecktarn_AA    |
+GLT_Assaultpack_Flecktarn_AAR   |
+GLT_Assaultpack_Flecktarn_AT    |
+GLT_Assaultpack_Flecktarn_LAT   |
+GLT_Backpack_Flecktarn_UAV      |
+GLT_Backpack_GMG                |
+GLT_Backpack_HMG                |
+GLT_Backpack_HMG_High_Support   |
+GLT_Backpack_HMG_Support        |
+GLT_Backpack_Mortar             |
+GLT_Backpack_Mortar_Support     |
+GLT_Backpack_Static_AA          |
+GLT_Backpack_Static_AT          |
+GLT_Backpack_Static_GMG_High    |
+GLT_Backpack_Static_HMG_High    |
+GLT_Bergen_Flecktarn            |
+GLT_Carryall_Flecktarn          |
+GLT_Carryall_Flecktarn_AAA      |
+GLT_Carryall_Flecktarn_AAT      |
+GLT_Fieldpack_Flecktarn         |
+GLT_Fieldpack_Medic_Flecktarn   |
+GLT_Fieldpack_Patch_Flecktarn   |
+GLT_Kitbag_Flecktarn            |
+GLT_Kitbag_Flecktarn_Ammo       |
+GLT_Kitbag_Flecktarn_Engineer   |
+GLT_Kitbag_Flecktarn_LAT        |
+GLT_Kitbag_Flecktarn_Support_AA |
+GLT_Kitbag_Flecktarn_Support_AT |
 
 Heads
 -----
