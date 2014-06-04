@@ -187,6 +187,14 @@ CfgWeapons                          | cfgVehicles
 GLT_Item_Antibiotic                 | GLT_Item_Antibiotic_Obj
 GLT_Item_Bandage                    | GLT_Item_Bandage_Obj
 GLT_Item_Bloodbag                   | GLT_Item_Bloodbag_Obj
+GLT_Item_Bloodbag_0_Neg             | GLT_Item_Bloodbag_0_Neg_Obj
+GLT_Item_Bloodbag_0_Pos             | GLT_Item_Bloodbag_0_Pos_Obj
+GLT_Item_Bloodbag_A_Neg             | GLT_Item_Bloodbag_A_Neg_Obj
+GLT_Item_Bloodbag_A_Pos             | GLT_Item_Bloodbag_A_Pos_Obj
+GLT_Item_Bloodbag_AB_Neg            | GLT_Item_Bloodbag_AB_Neg_Obj
+GLT_Item_Bloodbag_AB_Pos            | GLT_Item_Bloodbag_AB_Pos_Obj
+GLT_Item_Bloodbag_B_Neg             | GLT_Item_Bloodbag_B_Neg_Obj
+GLT_Item_Bloodbag_B_Pos             | GLT_Item_Bloodbag_B_Pos_Obj
 GLT_Item_Bloodbag_Damaged           | GLT_Item_Bloodbag_Damaged_Obj
 GLT_Item_Bloodbag_Empty             | GLT_Item_Bloodbag_Empty_Obj
 GLT_Item_Bloodbag_Empty_Damaged     | GLT_Item_Bloodbag_Empty_Damaged_Obj
