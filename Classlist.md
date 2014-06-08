@@ -250,7 +250,26 @@ GLT_Item_Axe                        | GLT_Item_Axe_Obj
 GLT_Item_Axe_Fire                   | GLT_Item_Axe_Fire_Obj
 GLT_Item_Butane_Canister            | GLT_Item_Butane_Canister_Obj
 GLT_Item_Butane_Canister_Torch      | GLT_Item_Butane_Canister_Torch_Obj
-GLT_Item_Butane_Can_Opener          | GLT_Item_Butane_Can_Opener_Obj
+GLT_Item_Can_Opener                 | GLT_Item_Can_Opener_Obj
+GLT_Item_Drill_Aku                  | GLT_Item_Drill_Aku_Obj
+GLT_Item_Ducttape                   | GLT_Item_Ducttape_Obj
+GLT_Item_File                       | GLT_Item_File_Obj
+GLT_Item_Fire_Extinguisher          | GLT_Item_Fire_Extinguisher_Obj
+GLT_Item_Gas_Canister               | GLT_Item_Gas_Canister_Obj
+GLT_Item_Gas_Cooker                 | GLT_Item_Gas_Cooker_Obj
+GLT_Item_Gloves                     | GLT_Item_Gloves_Obj
+GLT_Item_Grinder                    | GLT_Item_Grinder_Obj
+GLT_Item_Hammer                     | GLT_Item_Hammer_Obj
+GLT_Item_Matches                    | GLT_Item_Matches_Obj
+GLT_Item_MetalWire                  | GLT_Item_MetalWire_Obj
+GLT_Item_Meter3m                    | GLT_Item_Meter3m_Obj
+GLT_Item_Multimeter                 | GLT_Item_Multimeter_Obj
+GLT_Item_Pliers                     | GLT_Item_Pliers_Obj
+GLT_Item_Saw                        | GLT_Item_Saw_Obj
+GLT_Item_Screwdriver1               | GLT_Item_Screwdriver1_Obj
+GLT_Item_Screwdriver2               | GLT_Item_Screwdriver2_Obj
+GLT_Item_Shovel                     | GLT_Item_Shovel_Obj
+GLT_Item_Wrench                     | GLT_Item_Wrench_Obj
 
 Backpacks Civil
 ---------------
