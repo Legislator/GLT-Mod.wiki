@@ -6,14 +6,15 @@ Index
 4.  [Items Dead](#items-dead)
 5.  [Items Electronics](#items-electronics)
 6.  [Items Food](#items-food)
-7.  [Items Mechanic](#items-mechanic)
-8.  [Items Medic](#items-medic)
-9.  [Items Money](#items-money)
-10.  [Items Office](#items-office)
-11.  [Items Tools](#items-tools)
-12.  [Backpacks Civil] (#backpacks-civil)
-13.  [Backpacks GLT Flecktarn] (#backpacks-glt-flecktarn)
-14.  [Heads] (#heads)
+7.  [Items Maps](#items-maps)
+8.  [Items Mechanic](#items-mechanic)
+9.  [Items Medic](#items-medic)
+10.  [Items Money](#items-money)
+11.  [Items Office](#items-office)
+12.  [Items Tools](#items-tools)
+13.  [Backpacks Civil] (#backpacks-civil)
+14.  [Backpacks GLT Flecktarn] (#backpacks-glt-flecktarn)
+15.  [Heads] (#heads)
 
 Compositions
 ------------
@@ -165,6 +166,28 @@ GLT_Item_TinContainer_Empty        | GLT_Item_TinContainer_Empty_Obj
 GLT_Item_Tuna                      | GLT_Item_Tuna_Obj
 GLT_Item_Tuna_50_Empty             | GLT_Item_Tuna_50_Empty_Obj
 GLT_Item_Tuna_Empty                | GLT_Item_Tuna_Empty_Obj
+
+Items Maps
+-----------------
+Path to Config: \glt_items\glt_items_maps\
+
+CfgWeapons                         | cfgVehicles
+----------                         | -----------
+GLT_Item_Map_Altis_Old             | GLT_Item_Map_Altis_Old_Obj
+GLT_Item_Map_Altis_Old_Blood       | GLT_Item_Map_Altis_Old_Blood_Obj
+GLT_Item_Map_Altis_Treasure1       | GLT_Item_Map_Altis_Treasure1_Obj
+GLT_Item_Map_Altis_Treasure2       | GLT_Item_Map_Altis_Treasure2_Obj
+GLT_Item_Map_Altis_Treasure3       | GLT_Item_Map_Altis_Treasure3_Obj
+GLT_Item_Map_Altis_Treasure4       | GLT_Item_Map_Altis_Treasure4_Obj
+GLT_Item_Map_Altis_Treasure5       | GLT_Item_Map_Altis_Treasure5_Obj
+GLT_Item_Map_Altis_Treasure6       | GLT_Item_Map_Altis_Treasure6_Obj
+GLT_Item_Map_Altis_Treasure7       | GLT_Item_Map_Altis_Treasure7_Obj
+GLT_Item_Map_Altis_Treasure8       | GLT_Item_Map_Altis_Treasure8_Obj
+GLT_Item_Map_Altis_Treasure9       | GLT_Item_Map_Altis_Treasure9_Obj
+GLT_Item_Map_Altis_Treasure10      | GLT_Item_Map_Altis_Treasure10_Obj
+GLT_Item_Map_Altis_Treasure11      | GLT_Item_Map_Altis_Treasure11_Obj
+GLT_Item_Map_Altis_Treasure12      | GLT_Item_Map_Altis_Treasure12_Obj
+GLT_Item_Map_Altis_Treasure13      | GLT_Item_Map_Altis_Treasure13_Obj
 
 Items Mechanical
 -----------------
