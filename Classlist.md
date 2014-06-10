@@ -14,7 +14,12 @@ Index
 12.  [Items Tools](#items-tools)
 13.  [Backpacks Civil] (#backpacks-civil)
 14.  [Backpacks GLT Flecktarn] (#backpacks-glt-flecktarn)
-15.  [Heads] (#heads)
+15.  [Backpacks GLT Tropentarn] (#backpacks-glt-tropentarn)
+16.  [Backpacks GLT KSK] (#backpacks-glt-ksk)
+17.  [Backpacks GLT Nea Dimokratia] (#backpacks-ndk)
+18.  [Backpacks GLT Private Military Company] (#backpacks-pmc)
+19.  [Backpacks GLT USA] (#backpacks-usa)
+20.  [Heads] (#heads)
 
 Compositions
 ------------
@@ -356,6 +361,92 @@ GLT_Kitbag_Flecktarn_Engineer   |
 GLT_Kitbag_Flecktarn_LAT        |
 GLT_Kitbag_Flecktarn_Support_AA |
 GLT_Kitbag_Flecktarn_Support_AT |
+
+Backpacks GLT Tropentarn
+-----------------------
+Path to File: \glt_items_backpacks_glt_tropentarn\
+
+cfgVehicles                              |
+-----------                              |
+GLT_Assaultpack_Exp_Tropentarn           |
+GLT_Assaultpack_Tropentarn               |
+GLT_Assaultpack_Tropentarn_AA            |
+GLT_Assaultpack_Tropentarn_AAR           |
+GLT_Assaultpack_Tropentarn_AT            |
+GLT_Assaultpack_Tropentarn_LAT           |
+GLT_Backpack_Tropentarn_UAV              |
+GLT_Backpack_GMG_Tropentarn              |
+GLT_Backpack_HMG_Tropentarn              |
+GLT_Backpack_HMG_High_Support_Tropentarn |
+GLT_Backpack_HMG_Support_Tropentarn      |
+GLT_Backpack_Mortar_Tropentarn           |
+GLT_Backpack_Mortar_Support_Tropentarn   |
+GLT_Backpack_Static_AA_Tropentarn        |
+GLT_Backpack_Static_AT_Tropentarn        |
+GLT_Backpack_Static_GMG_High_Tropentarn  |
+GLT_Backpack_Static_HMG_High_Tropentarn  |
+GLT_Bergen_Tropentarn                    |
+GLT_Carryall_Tropentarn                  |
+GLT_Carryall_Tropentarn_AAA              |
+GLT_Carryall_Tropentarn_AAT              |
+GLT_Fieldpack_Tropentarn                 |
+GLT_Fieldpack_Medic_Tropentarn           |
+GLT_Fieldpack_Patch_Tropentarn           |
+GLT_Kitbag_Tropentarn                    |
+GLT_Kitbag_Tropentarn_Ammo               |
+GLT_Kitbag_Tropentarn_Engineer           |
+GLT_Kitbag_Tropentarn_LAT                |
+GLT_Kitbag_Tropentarn_Support_AA         |
+GLT_Kitbag_Tropentarn_Support_AT         |
+
+Backpacks GLT KSK
+-----------------
+Path to File: \glt_items_backpacks_glt_ksk\
+
+cfgVehicles                              |
+-----------                              |
+GLT_Bergen_KSK                           |
+GLT_Bergen_KSK_AA                        |
+GLT_Bergen_KSK_AT                        |
+GLT_Bergen_KSK_Engineer                  |
+GLT_Bergen_KSK_Exp                       |
+GLT_Bergen_KSK_Medic                     |
+GLT_Bergen_KSK_Sniper                    |
+
+Backpacks Nea Dimokratia
+------------------------
+Path to File: \glt_items_backpacks_ndk\
+
+cfgVehicles                              |
+-----------                              |
+GLT_Assaultpack_NDK                      |
+GLT_Backpack_Bergen_NDK                  |
+GLT_Carryall_NDK                         |
+GLT_Carryall_NDK_AAA                     |
+GLT_Carryall_NDK_AAT                     |
+GLT_Carryall_NDK_LAT                     |
+GLT_Fieldpack_Medic_NDK                  |
+GLT_Fieldpack_NDK                        |
+GLT_Kitbag_NDK                           |
+GLT_Kitbag_NDK_Engineer                  |
+
+Backpacks PMC
+-------------
+Path to File: \glt_items_backpacks_pmc\
+
+cfgVehicles                              |
+-----------                              |
+GLT_Backpack_Engineer_PMC                |
+GLT_FieldPack_Black_AA                   |
+GLT_FieldPack_Black_Sniper               |
+
+Backpacks USA
+-------------
+Path to File: \glt_items_backpacks_usa\
+
+cfgVehicles                              |
+-----------                              |
+GLT_Backpack_Medic_Black                 |
 
 Heads
 -----
