@@ -19,7 +19,8 @@ Index
 17.  [Backpacks GLT Nea Dimokratia] (#backpacks-ndk)
 18.  [Backpacks GLT Private Military Company] (#backpacks-pmc)
 19.  [Backpacks GLT USA] (#backpacks-usa)
-20.  [Heads] (#heads)
+20.  [Clothes Civil] (#clothes-civil)
+21.  [Heads] (#heads)
 
 Compositions
 ------------
@@ -447,6 +448,31 @@ Path to File: \glt_items_backpacks_usa\
 cfgVehicles                              |
 -----------                              |
 GLT_Backpack_Medic_Black                 |
+
+Clothes Civil
+-------------
+Path to File: \glt_items_clothes_civil\
+
+cfgWeapons                               | cfgVehicles                             
+----------                               | -----------
+GLT_Clothes_Bandit01                     | -
+GLT_Clothes_Bandit02                     | -
+GLT_Clothes_Bandit03                     | -
+GLT_Clothes_Bandit04                     | -
+GLT_Clothes_Bandit05                     | -
+GLT_Clothes_Bandit06                     | -
+GLT_Clothes_Doctor_Altis                 | -
+GLT_Clothes_Jeans1                       | GLT_Civilian_Jeans1_Clothes
+GLT_Clothes_Jeans2                       | -
+GLT_Clothes_Policeman_Altis              | -
+GLT_Clothes_Survivor01                   | -
+GLT_Clothes_Survivor02                   | -
+GLT_Clothes_Survivor03                   | -
+GLT_Clothes_Survivor04                   | -
+GLT_Clothes_Survivor05                   | -
+GLT_Clothes_Survivor06                   | -
+GLT_Clothes_Survivor07                   | -
+GLT_Clothes_Survivor08                   | -
 
 Heads
 -----
