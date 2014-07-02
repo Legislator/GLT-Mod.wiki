@@ -125,6 +125,9 @@ Path to Config: \glt_items\glt_items_food\
 
 CfgWeapons                         | cfgVehicles
 ----------                         | -----------
+GLT_Item_Apple_Green               | GLT_Item_Apple_Green_Obj
+GLT_Item_Apple_Red                 | GLT_Item_Apple_Red_Obj
+GLT_Item_Apple_Yellow              | GLT_Item_Apple_Yellow_Obj
 GLT_Item_BakedBeans                | GLT_Item_BakedBeans_Obj
 GLT_Item_BakedBeans_50_Empty       | GLT_Item_BakedBeans_50_Empty_Obj
 GLT_Item_BakedBeans_Empty          | GLT_Item_BakedBeans_Empty_Obj
