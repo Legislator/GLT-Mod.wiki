@@ -1,52 +1,17 @@
 Index
 -----
-1.  [Compositions](#items-electronics)
-2.  [Items Main] (#items-main)
-3.  [Items Camping](#items-camping)
-4.  [Items Dead](#items-dead)
-5.  [Items Electronics](#items-electronics)
-6.  [Items Food](#items-food)
-7.  [Items Maps](#items-maps)
-8.  [Items Mechanic](#items-mechanic)
-9.  [Items Medic](#items-medic)
-10.  [Items Money](#items-money)
-11.  [Items Office](#items-office)
-12.  [Items Tools](#items-tools)
+1.  [Items Main] (#items-main)
+2.  [Items Camping](#items-camping)
+3.  [Items Dead](#items-dead)
+4.  [Items Electronics](#items-electronics)
+5.  [Items Food](#items-food)
+6.  [Items Maps](#items-maps)
+7.  [Items Mechanic](#items-mechanic)
+8.  [Items Medic](#items-medic)
+9.  [Items Money](#items-money)
+10.  [Items Office](#items-office)
+11.  [Items Tools](#items-tools)
 13.  [Clothes Civil] (#clothes-civil)
-14.  [Heads] (#heads)
-
-Compositions
-------------
-Path to File: \glt_survive\glt_compositions\ & \glt_core\glt_functions\fnc_comp\
-
-Name                           | Contains objects of
-----                           | -------------------
-glt_anti-air                   | All in Arma 
-glt_anti-air_tropentarn        | All in Arma 
-glt_anti-air_a3                | Arma 3 
-glt_anti-air_a3_tropentarn     | Arma 3 
-glt_anti-air_csat              | All in Arma 
-glt_anti-air_csat_a3           | Arma 3 
-glt_camp3                      | All in Arma 
-glt_camp3_a3                   | Arma 3 
-glt_camp4                      | All in Arma 
-glt_camp4_a3                   | Arma 3 
-glt_camping1                   | All in Arma 
-glt_camping1_tropentarn        | All in Arma 
-glt_camping1_a3                | Arma 3 
-glt_camping1_a3_tropentarn     | Arma 3 
-glt_helipad                    | All in Arma 
-glt_helipad_a3                 | Arma 3 
-glt_helipad_csat               | All in Arma 
-glt_helipad_csat_a3            | Arma 3 
-glt_smallbase                  | All in Arma 
-glt_smallbase_a3               | Arma 3 
-glt_smallbase_usa              | All in Arma 
-glt_smallbase_usa_a3           | Arma 3 
-glt_weapon_store               | All in Arma 
-glt_weapon_store_tropentarn    | All in Arma 
-glt_weapon_store_a3            | Arma 3 
-glt_weapon_store_a3_tropentarn | Arma 3 
 
 Items Main
 ----------
@@ -295,36 +260,3 @@ GLT_Item_Screwdriver1               | GLT_Item_Screwdriver1_Obj
 GLT_Item_Screwdriver2               | GLT_Item_Screwdriver2_Obj
 GLT_Item_Shovel                     | GLT_Item_Shovel_Obj
 GLT_Item_Wrench                     | GLT_Item_Wrench_Obj
-
-Clothes Civil
--------------
-Path to File: \glt_items_clothes_civil\
-
-cfgWeapons                               | cfgVehicles                             
-----------                               | -----------
-GLT_Clothes_Bandit01                     | -
-GLT_Clothes_Bandit02                     | -
-GLT_Clothes_Bandit03                     | -
-GLT_Clothes_Bandit04                     | -
-GLT_Clothes_Bandit05                     | -
-GLT_Clothes_Bandit06                     | -
-GLT_Clothes_Doctor_Altis                 | -
-GLT_Clothes_Jeans1                       | GLT_Civilian_Jeans1_Clothes
-GLT_Clothes_Jeans2                       | -
-GLT_Clothes_Policeman_Altis              | -
-GLT_Clothes_Survivor01                   | -
-GLT_Clothes_Survivor02                   | -
-GLT_Clothes_Survivor03                   | -
-GLT_Clothes_Survivor04                   | -
-GLT_Clothes_Survivor05                   | -
-GLT_Clothes_Survivor06                   | -
-GLT_Clothes_Survivor07                   | -
-GLT_Clothes_Survivor08                   | -
-
-Heads
------
-Path to File: \glt_heads\ 
-
-cfgFaces                        |
---------                        |
-GLT_Deadface                    |
