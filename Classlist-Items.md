@@ -11,7 +11,6 @@ Index
 9.  [Items Money](#items-money)
 10.  [Items Office](#items-office)
 11.  [Items Tools](#items-tools)
-13.  [Clothes Civil] (#clothes-civil)
 
 Items Main
 ----------
