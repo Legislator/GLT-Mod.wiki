@@ -31,6 +31,7 @@ Path to Config: \glt_objects\glt_objects_camping\
 cfgVehicles                              |
 -----------                              |
 GLT_Tent_A_Flecktarn                     |
+GLT_Tent_A_Tropentarn                    |
 GLT_Tent_Round_Blue                      |
 GLT_Tent_Round_Cyan                      |
 GLT_Tent_Round_Green                     |
