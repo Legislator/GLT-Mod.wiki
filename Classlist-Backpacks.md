@@ -51,6 +51,7 @@ GLT_Backpack_HMG_High_Support   |
 GLT_Backpack_HMG_Support        |
 GLT_Backpack_Mortar             |
 GLT_Backpack_Mortar_Support     |
+GLT_Backpack_Parachute_Flecktarn|
 GLT_Backpack_Static_AA          |
 GLT_Backpack_Static_AT          |
 GLT_Backpack_Static_GMG_High    |
@@ -88,6 +89,7 @@ GLT_Backpack_HMG_High_Support_Tropentarn |
 GLT_Backpack_HMG_Support_Tropentarn      |
 GLT_Backpack_Mortar_Tropentarn           |
 GLT_Backpack_Mortar_Support_Tropentarn   |
+GLT_Backpack_Parachute_Tropentarn        |
 GLT_Backpack_Static_AA_Tropentarn        |
 GLT_Backpack_Static_AT_Tropentarn        |
 GLT_Backpack_Static_GMG_High_Tropentarn  |
@@ -112,6 +114,7 @@ Path to File: \glt_items_backpacks_glt_ksk\
 
 cfgVehicles                              |
 -----------                              |
+GLT_Backpack_Parachute_KSK               |
 GLT_Bergen_KSK                           |
 GLT_Bergen_KSK_AA                        |
 GLT_Bergen_KSK_AT                        |
