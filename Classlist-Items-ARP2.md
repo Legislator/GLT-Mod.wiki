@@ -39,3 +39,4 @@ cfgWeapons              | cfgVehicles
 GLT_Item_Binder_Closed  | GLT_Item_Binder_Closed_Obj
 GLT_Item_Binder_Open    | GLT_Item_Binder_Open_Obj
 -                       | GLT_Item_Binders
+GLT_Item_Binder         | GLT_Item_Binder_Obj
