@@ -1,0 +1,39 @@
+Index
+-----
+1.  [Items Drugs] (#items-drugs)
+2.  [Items Electronic](#items-electronic)
+3.  [Items Money](#items-money)
+4.  [Items Office](#items-office)
+
+Items Drugs
+-----------
+Path to Config: \glt_items_arp2\
+
+cfgWeapons              | cfgVehicles
+----------              | -----------
+GLT_Item_8Ball          | GLT_Item_8Ball_Obj
+
+Items Electronic
+----------------
+Path to Config: \glt_items_arp2\
+
+cfgWeapons              | cfgVehicles
+----------              | -----------
+GLT_Item_117Radio       | GLT_Item_117Radio_Obj
+
+Items Money
+-----------
+Path to Config: \glt_items_arp2\
+
+cfgWeapons              | cfgVehicles
+----------              | -----------
+GLT_Item_Armacard       | GLT_Item_Armacard_Obj
+
+
+Items Office
+------------
+Path to Config: \glt_items_arp2\
+
+cfgWeapons              | cfgVehicles
+----------              | -----------
+GLT_Item_Binder_Closed  | GLT_Item_Binder_Closed_Obj
