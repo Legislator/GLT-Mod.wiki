@@ -17,10 +17,10 @@ Items Main
 ----------
 Path to File: \glt_items\ 
 
-cfgVehicles    
------------                     
-GLT_Clothing_Box
-GLT_Headgear_Box
+cfgVehicles             |
+-----------             |       
+GLT_Clothing_Box        |
+GLT_Headgear_Box        |
 
 Items Camping
 -------------
