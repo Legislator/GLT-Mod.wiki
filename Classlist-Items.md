@@ -209,6 +209,15 @@ GLT_Item_Painkillers                | GLT_Item_Painkillers_Obj
 GLT_Item_VitaminBottle              | GLT_Item_VitaminBottle_Obj
 GLT_Item_WaterPurificationTablets   | GLT_Item_WaterPurificationTablets_Obj
 
+Items Military
+--------------
+Path to Config: \glt_items\glt_items_military\
+
+CfgWeapons                          | cfgVehicles
+----------                          | -----------
+GLT_Item_Dog_Tags                   | GLT_Item_Dog_Tags_Obj
+GLT_Item_Map_Assault                | GLT_Item_Map_Assault_Obj
+
 Items Money
 -----------
 Path to Config: \glt_items\glt_items_money\
