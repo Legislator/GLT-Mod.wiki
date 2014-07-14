@@ -8,9 +8,10 @@ Index
 6.  [Items Maps](#items-maps)
 7.  [Items Mechanic](#items-mechanic)
 8.  [Items Medic](#items-medic)
-9.  [Items Money](#items-money)
-10.  [Items Office](#items-office)
-11.  [Items Tools](#items-tools)
+9.  [Items Military](#items-military)
+10.  [Items Money](#items-money)
+11.  [Items Office](#items-office)
+12.  [Items Tools](#items-tools)
 
 Items Main
 ----------
@@ -141,19 +142,26 @@ CfgWeapons                         | cfgVehicles
 ----------                         | -----------
 GLT_Item_Map_Altis_Old             | GLT_Item_Map_Altis_Old_Obj
 GLT_Item_Map_Altis_Old_Blood       | GLT_Item_Map_Altis_Old_Blood_Obj
-GLT_Item_Map_Altis_Treasure1       | GLT_Item_Map_Altis_Treasure1_Obj
-GLT_Item_Map_Altis_Treasure2       | GLT_Item_Map_Altis_Treasure2_Obj
-GLT_Item_Map_Altis_Treasure3       | GLT_Item_Map_Altis_Treasure3_Obj
-GLT_Item_Map_Altis_Treasure4       | GLT_Item_Map_Altis_Treasure4_Obj
-GLT_Item_Map_Altis_Treasure5       | GLT_Item_Map_Altis_Treasure5_Obj
-GLT_Item_Map_Altis_Treasure6       | GLT_Item_Map_Altis_Treasure6_Obj
-GLT_Item_Map_Altis_Treasure7       | GLT_Item_Map_Altis_Treasure7_Obj
-GLT_Item_Map_Altis_Treasure8       | GLT_Item_Map_Altis_Treasure8_Obj
-GLT_Item_Map_Altis_Treasure9       | GLT_Item_Map_Altis_Treasure9_Obj
-GLT_Item_Map_Altis_Treasure10      | GLT_Item_Map_Altis_Treasure10_Obj
-GLT_Item_Map_Altis_Treasure11      | GLT_Item_Map_Altis_Treasure11_Obj
-GLT_Item_Map_Altis_Treasure12      | GLT_Item_Map_Altis_Treasure12_Obj
-GLT_Item_Map_Altis_Treasure13      | GLT_Item_Map_Altis_Treasure13_Obj
+GLT_Item_Stash_Note1               | GLT_Item_Stash_Note1_Obj
+GLT_Item_Stash_Note2               | GLT_Item_Stash_Note2_Obj
+GLT_Item_Stash_Note3               | GLT_Item_Stash_Note3_Obj
+GLT_Item_Stash_Note4               | GLT_Item_Stash_Note4_Obj
+GLT_Item_Stash_Note5               | GLT_Item_Stash_Note5_Obj
+GLT_Item_Stash_Note6               | GLT_Item_Stash_Note6_Obj
+GLT_Item_Stash_Note7               | GLT_Item_Stash_Note7_Obj
+GLT_Item_Stash_Note8               | GLT_Item_Stash_Note8_Obj
+GLT_Item_Stash_Note9               | GLT_Item_Stash_Note9_Obj
+GLT_Item_Stash_Note10              | GLT_Item_Stash_Note10_Obj
+GLT_Item_Stash_Note11              | GLT_Item_Stash_Note11_Obj
+GLT_Item_Stash_Note12              | GLT_Item_Stash_Note12_Obj
+GLT_Item_Stash_Note13              | GLT_Item_Stash_Note13_Obj
+GLT_Item_Stash_Note14              | GLT_Item_Stash_Note14_Obj
+GLT_Item_Stash_Note15              | GLT_Item_Stash_Note15_Obj
+GLT_Item_Stash_Note16              | GLT_Item_Stash_Note16_Obj
+GLT_Item_Stash_Note17              | GLT_Item_Stash_Note17_Obj
+GLT_Item_Stash_Note18              | GLT_Item_Stash_Note18_Obj
+GLT_Item_Stash_Note19              | GLT_Item_Stash_Note19_Obj
+GLT_Item_Stash_Note20              | GLT_Item_Stash_Note20_Obj
 
 Items Mechanical
 -----------------
