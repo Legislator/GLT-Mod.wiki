@@ -2,8 +2,9 @@ Index
 -----
 1.  [Items Drugs] (#items-drugs)
 2.  [Items Electronic](#items-electronic)
-3.  [Items Money](#items-money)
-4.  [Items Office](#items-office)
+3.  [Items Food](#items-food)
+4.  [Items Money](#items-money)
+5.  [Items Office](#items-office)
 
 Items Drugs
 -----------
@@ -20,6 +21,14 @@ Path to Config: \glt_items_arp2\
 cfgWeapons              | cfgVehicles
 ----------              | -----------
 GLT_Item_117Radio       | GLT_Item_117Radio_Obj
+
+Items Food
+----------
+Path to Config: \glt_items_arp2\
+
+cfgWeapons              | cfgVehicles
+----------              | -----------
+-                       | GLT_Item_Box_MRE
 
 Items Money
 -----------
