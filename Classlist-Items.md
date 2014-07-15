@@ -216,6 +216,8 @@ Path to Config: \glt_items\glt_items_military\
 CfgWeapons                          | cfgVehicles
 ----------                          | -----------
 GLT_Item_Dog_Tags                   | GLT_Item_Dog_Tags_Obj
+GLT_Item_File_Documents1            | GLT_Item_File_Documents1_Obj
+GLT_Item_File_Documents2            | GLT_Item_File_Documents2_Obj
 GLT_Item_File_Map                   | GLT_Item_File_Map_Obj
 GLT_Item_File_Photos                | GLT_Item_File_Photos_Obj
 GLT_Item_Map_Assault                | GLT_Item_Map_Assault_Obj
