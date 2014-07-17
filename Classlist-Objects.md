@@ -2,7 +2,11 @@ Index
 -----
 1.  [Objects Main] (#objects-main)
 2.  [Objects Camping](#objects-camping)
-3.  [Objects Military](#objects-military)
+3.  [Objects Dead](#objects-dead)
+4.  [Objects Electronic](#objects-electronic)
+5.  [Objects Industrial](#objects-industrial)
+6.  [Objects Military](#objects-military)
+7.  [Objects Wrecks](#objects-wrecks)
 
 Objects Main
 ------------
@@ -25,11 +29,47 @@ cfgVehicles                              |
 GLT_Tent_A_Flecktarn                     |
 GLT_Tent_A_Tropentarn                    |
 GLT_Tent_Round_Blue                      |
+GLT_Tent_Round_Blue_Damaged              |
 GLT_Tent_Round_Cyan                      |
+GLT_Tent_Round_Flecktarn                 |
 GLT_Tent_Round_Green                     |
 GLT_Tent_Round_Pink                      |
 GLT_Tent_Round_Red                       |
+GLT_Tent_Round_Tropentarn                |
 GLT_Tent_Round_Yellow                    |
+
+Objects Dead
+------------
+Path to Config: \glt_objects\glt_objects_dead\
+
+cfgVehicles                              |
+-----------                              |
+GLT_Body_Dead                            |
+GLT_Hanged                               |
+GLT_Hanged_Doctor                        |
+GLT_Mass_Grave                           |
+GLT_Sound_Flies                          |
+
+cfgSFX                                   |
+------                                   |
+GLT_FliesSfx                             |
+
+Objects Electronic
+------------------
+Path to Config: \glt_objects\glt_objects_electronic\
+
+cfgVehicles                              |
+-----------                              |
+GLT_Small_TV                             |
+
+Objects Industrial
+------------------
+Path to Config: \glt_objects\glt_objects_industrial\
+
+cfgVehicles                              |
+-----------                              |
+GLT_CratesWooden_Food                    |
+GLT_Tyre_Heap_Burning                    |
 
 Objects Military
 ----------------
@@ -46,6 +86,19 @@ GLT_Box_Supply                           |
 GLT_Box_Support                          |
 GLT_Box_Wps                              |
 GLT_Box_WpsSpecial                       |
+GLT_Guerilla_Box_Ammo                    |
+GLT_Guerilla_Box_Special                 |
+GLT_Guerilla_Box_Wps                     |
+GLT_Guerilla_Cache                       |
 GLT_Steerable_Parachute_Flecktarn        |
 GLT_Steerable_Parachute_KSK              |
 GLT_Steerable_Parachute_Tropentarn       |
+
+Objects Wrecks
+--------------
+Path to Config: \glt_objects\glt_objects_wrecks
+
+cfgVehicles                              |
+-----------                              |
+GLT_BVP_Wreck                            |
+GLT_Wreck_C130J                          |
