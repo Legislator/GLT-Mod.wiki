@@ -1,4 +1,5 @@
 1.  [Jerrycans] (#items-jerrycans)
+2.  [Sounds] (#items-sounds)
 
 Jerrycans
 ---------
@@ -19,6 +20,9 @@ GLT_Item_Jerrycan_Fuel_20_Liter_Diesel      | GLT_Item_Jerrycan_Fuel_20_Liter_Di
 GLT_Item_Jerrycan_Fuel_20_Liter_E20         | GLT_Item_Jerrycan_Fuel_20_Liter_E20_Obj
 GLT_Item_Jerrycan_Fuel_20_Liter_Empty       | GLT_Item_Jerrycan_Fuel_20_Liter_Empty_Obj
 GLT_Item_Jerrycan_Fuel_20_Liter_Super       | GLT_Item_Jerrycan_Fuel_20_Liter_Super_Obj
+
+Sounds
+------
 
 cfgSounds                |
 ---------                |
