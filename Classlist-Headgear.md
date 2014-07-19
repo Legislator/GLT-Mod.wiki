@@ -39,6 +39,14 @@ GLT_Hat_Black                            | GLT_Item_Hat_Black_Obj
 GLT_Hat_Brown                            | GLT_Item_Hat_Brown_Obj
 GLT_Hat_Brown_Bandit                     | GLT_Item_Hat_Brown_Bandit_Obj
 GLT_Hat_Police                           | GLT_Item_Hat_Police_Obj
+GLT_Hat_Turban1                          | GLT_Item_Hat_Turban1_Obj
+GLT_Hat_Turban2                          | GLT_Item_Hat_Turban2_Obj
+GLT_Hat_Turban3                          | GLT_Item_Hat_Turban3_Obj
+GLT_Hat_Turban4                          | GLT_Item_Hat_Turban4_Obj
+GLT_Hat_Turban5                          | GLT_Item_Hat_Turban5_Obj
+GLT_Hat_Turban_Small1                    | GLT_Item_Hat_Turban_Small1_Obj
+GLT_Hat_Turban_Small2                    | GLT_Item_Hat_Turban_Small2_Obj
+GLT_Hat_Turban_Small3                    | GLT_Item_Hat_Turban_Small3_Obj
 GLT_Helmet_Pilot_Imperial                | GLT_Item_Helmet_Pilot_Imperial_Obj
 GLT_Helmet_Pilot_Rebel                   | GLT_Item_Helmet_Pilot_Rebel_Obj
 GLT_Helmet_Pilot_Sparta                  | GLT_Item_Helmet_Pilot_Sparta_Obj
