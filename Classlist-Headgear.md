@@ -38,10 +38,13 @@ GLT_Hat_AAF                              | GLT_Item_Hat_AAF_Obj
 GLT_Hat_Black                            | GLT_Item_Hat_Black_Obj
 GLT_Hat_Brown                            | GLT_Item_Hat_Brown_Obj
 GLT_Hat_Brown_Bandit                     | GLT_Item_Hat_Brown_Bandit_Obj
+GLT_Hat_Police                           | GLT_Item_Hat_Police_Obj
 GLT_Helmet_Pilot_Imperial                | GLT_Item_Helmet_Pilot_Imperial_Obj
 GLT_Helmet_Pilot_Rebel                   | GLT_Item_Helmet_Pilot_Rebel_Obj
 GLT_Helmet_Pilot_Sparta                  | GLT_Item_Helmet_Pilot_Sparta_Obj
 GLT_Woolhat_Black                        | -
+GLT_Woolhat_Blk                          | GLT_Item_Woolhat_Black_Obj
+GLT_Woolhat_Brown                        | GLT_Item_Woolhat_Brown_Obj
 
 
 
