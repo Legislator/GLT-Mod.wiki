@@ -111,6 +111,7 @@ GLT_Item_CerealsBox_25_Empty       | GLT_Item_CerealsBox_25_Empty_Obj
 GLT_Item_CerealsBox_50_Empty       | GLT_Item_CerealsBox_50_Empty_Obj
 GLT_Item_CerealsBox_75_Empty       | GLT_Item_CerealsBox_75_Empty_Obj
 GLT_Item_CerealsBox_Empty          | GLT_Item_CerealsBox_Empty_Obj
+GLT_Item_FryingPan                 | GLT_Item_FryingPan_Obj
 GLT_Item_Mackerel                  | GLT_Item_Mackerel_Obj
 GLT_Item_Mackerel_Empty            | GLT_Item_Mackerel_Empty_Obj
 GLT_Item_Meat_Raw                  | GLT_Item_Meat_Raw_Obj
