@@ -179,6 +179,15 @@ GLT_Item_Canister_Plastic          | GLT_Item_Canister_Plastic_Obj
 GLT_Item_Car_Glass_Big             | GLT_Item_Car_Glass_Big_Obj
 GLT_Item_Car_Glass_Small           | GLT_Item_Car_Glass_Small_Obj
 GLT_Item_JunkPile                  | GLT_Item_JunkPile_Obj
+GLT_Item_Spraycan_Black            | GLT_Item_Spraycan_Black_Obj
+GLT_Item_Spraycan_Blue             | GLT_Item_Spraycan_Blue_Obj
+GLT_Item_Spraycan_Cyan             | GLT_Item_Spraycan_Cyan_Obj
+GLT_Item_Spraycan_Green            | GLT_Item_Spraycan_Green_Obj
+GLT_Item_Spraycan_Orange           | GLT_Item_Spraycan_Orange_Obj
+GLT_Item_Spraycan_Pink             | GLT_Item_Spraycan_Pink_Obj
+GLT_Item_Spraycan_Red              | GLT_Item_Spraycan_Red_Obj
+GLT_Item_Spraycan_White            | GLT_Item_Spraycan_White_Obj
+GLT_Item_Spraycan_Yellow           | GLT_Item_Spraycan_Yellow_Obj
 GLT_Item_Tyre                      | GLT_Item_Tyre_Obj
 
 Items Medic
