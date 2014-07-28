@@ -21,6 +21,7 @@ Path to Config: \glt_items_arp2\
 cfgWeapons              | cfgVehicles
 ----------              | -----------
 GLT_Item_117Radio       | GLT_Item_117Radio_Obj
+GLT_Item_Blackbox       | GLT_Item_Blackbox_Obj
 
 Items Food
 ----------
