@@ -54,6 +54,11 @@ cfgSFX                                   |
 ------                                   |
 GLT_FliesSfx                             |
 
+cfgSounds                                |
+---------                                |
+GLT_Flies1                               |
+GLT_Flies2                               |
+
 Objects Electronic
 ------------------
 Path to Config: \glt_objects\glt_objects_electronic\
