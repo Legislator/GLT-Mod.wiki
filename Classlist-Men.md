@@ -1,0 +1,13 @@
+1.  [Civilian Middle East] (#civilian-middle-east)
+
+Civilian Middle East
+--------------------
+Path to File: \glt_units_men_civil_middle_east\
+
+cfgVehicles               |                 
+-----------               |
+GLT_Civilian_Middle_East1 |
+GLT_Civilian_Middle_East2 |
+GLT_Civilian_Middle_East3 |
+GLT_Civilian_Middle_East4 |
+GLT_Civilian_Middle_East5 |
