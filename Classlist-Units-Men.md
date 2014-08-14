@@ -10,7 +10,9 @@ cfgVehicles               |
 GLT_Doctor1               |
 GLT_Doctor2               |
 GLT_Doctor3               |
+GLT_Doctor_Altis          |
 GLT_Doctor_Bloody         |
+GLT_Pilot_Ambulance       |
 
 Civilian Middle East
 --------------------
