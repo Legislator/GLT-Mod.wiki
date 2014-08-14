@@ -1,4 +1,14 @@
-1.  [Civilian Middle East] (#civilian-middle-east)
+2.  [Civilian Ambulance] (#civilian-ambulance)
+2.  [Civilian Middle East] (#civilian-middle-east)
+
+Civilian Ambulance
+------------------
+Path to File: \glt_units_men_civil_ambulance\
+
+cfgVehicles               |                 
+-----------               |
+GLT_Doctor1               |
+
 
 Civilian Middle East
 --------------------
