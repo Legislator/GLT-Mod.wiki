@@ -8,6 +8,7 @@ Path to File: \glt_units_men_civil_ambulance\
 cfgVehicles               |                 
 -----------               |
 GLT_Doctor1               |
+GLT_Doctor1               |
 
 
 Civilian Middle East
