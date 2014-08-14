@@ -12,6 +12,7 @@ GLT_Clothes_Bandit03                     | -
 GLT_Clothes_Bandit04                     | -
 GLT_Clothes_Bandit05                     | -
 GLT_Clothes_Bandit06                     | -
+GLT_Clothes_Doctor1                      | -
 GLT_Clothes_Doctor_Altis                 | -
 GLT_Clothes_Farmer1                      | -
 GLT_Clothes_Farmer2                      | -
