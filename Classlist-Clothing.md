@@ -39,6 +39,8 @@ Clothes Middle East
 ------------------- 
 Path to File: \glt_items_clothes_civil_middle_east\
 
+cfgWeapons                               | cfgVehicles                             
+----------                               | -----------
 GLT_Clothes_Middle_East1                 | -
 GLT_Clothes_Middle_East2                 | -
 GLT_Clothes_Middle_East3                 | -
