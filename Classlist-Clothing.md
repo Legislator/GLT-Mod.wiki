@@ -1,9 +1,12 @@
-1.  [Clothes Civil] (#clothes-civil)
-2.  [Clothes Middle East] (#clothes-middle-east)
+1.  [Clothes Bandits] (#clothes-bandits)
+2.  [Clothes Civil] (#clothes-civil)
+3.  [Clothes Civil Medic] (#clothes-civil-medic)
+4.  [Clothes Middle East] (#clothes-middle-east)
+5.  [Clothes Survivors] (#clothes-survivors)
 
-Clothes Civil
--------------
-Path to File: \glt_items_clothes_civil\
+Clothes Bandits
+---------------
+Path to File: \glt_items_clothes_civil\glt_items_clothes_civil_bandits\
 
 cfgWeapons                               | cfgVehicles                             
 ----------                               | -----------
@@ -13,11 +16,13 @@ GLT_Clothes_Bandit03                     | -
 GLT_Clothes_Bandit04                     | -
 GLT_Clothes_Bandit05                     | -
 GLT_Clothes_Bandit06                     | -
-GLT_Clothes_Doctor1                      | -
-GLT_Clothes_Doctor2                      | -
-GLT_Clothes_Doctor3                      | -
-GLT_Clothes_Doctor_Altis                 | -
-GLT_Clothes_Doctor_Bloody                | -
+
+Clothes Civil
+-------------
+Path to File: \glt_items_clothes_civil\
+
+cfgWeapons                               | cfgVehicles                             
+----------                               | -----------
 GLT_Clothes_Farmer1                      | -
 GLT_Clothes_Farmer2                      | -
 GLT_Clothes_Farmer3                      | -
@@ -26,14 +31,18 @@ GLT_Clothes_Jeans1                       | GLT_Civilian_Jeans1_Clothes
 GLT_Clothes_Jeans2                       | -
 GLT_Clothes_Leather_Jacket               | -
 GLT_Clothes_Policeman_Altis              | -
-GLT_Clothes_Survivor01                   | -
-GLT_Clothes_Survivor02                   | -
-GLT_Clothes_Survivor03                   | -
-GLT_Clothes_Survivor04                   | -
-GLT_Clothes_Survivor05                   | -
-GLT_Clothes_Survivor06                   | -
-GLT_Clothes_Survivor07                   | -
-GLT_Clothes_Survivor08                   | -
+
+Clothes Civil Medic
+-------------------
+Path to File: \glt_items_clothes_civil\glt_items_clothes_civil_medic\
+
+cfgWeapons                               | cfgVehicles                             
+----------                               | -----------
+GLT_Clothes_Doctor1                      | -
+GLT_Clothes_Doctor2                      | -
+GLT_Clothes_Doctor3                      | -
+GLT_Clothes_Doctor_Altis                 | -
+GLT_Clothes_Doctor_Bloody                | -
 
 Clothes Middle East  
 ------------------- 
@@ -57,3 +66,17 @@ GLT_Clothes_Middle_East13                | -
 GLT_Clothes_Middle_East14                | -
 GLT_Clothes_Middle_East15                | -
 
+Clothes Survivors
+-------------
+Path to File: \glt_items_clothes_civil\glt_items_clothes_civil_survivors\
+
+cfgWeapons                               | cfgVehicles                             
+----------                               | -----------
+GLT_Clothes_Survivor01                   | -
+GLT_Clothes_Survivor02                   | -
+GLT_Clothes_Survivor03                   | -
+GLT_Clothes_Survivor04                   | -
+GLT_Clothes_Survivor05                   | -
+GLT_Clothes_Survivor06                   | -
+GLT_Clothes_Survivor07                   | -
+GLT_Clothes_Survivor08                   | -
