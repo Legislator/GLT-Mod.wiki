@@ -18,10 +18,20 @@ Civilian Middle East
 --------------------
 Path to File: \glt_units_men_civil_middle_east\
 
-cfgVehicles               |                 
------------               |
-GLT_Civilian_Middle_East1 |
-GLT_Civilian_Middle_East2 |
-GLT_Civilian_Middle_East3 |
-GLT_Civilian_Middle_East4 |
-GLT_Civilian_Middle_East5 |
+cfgVehicles                         |                 
+-----------                         |
+GLT_Civilian_Middle_East1           |
+GLT_Civilian_Middle_East2           |
+GLT_Civilian_Middle_East3           |
+GLT_Civilian_Middle_East4           |
+GLT_Civilian_Middle_East5           |
+GLT_Civilian_Middle_East6           |
+GLT_Civilian_Middle_East7           |
+GLT_Civilian_Middle_East8           |
+GLT_Civilian_Middle_East9           |
+GLT_Civilian_Middle_East10          |
+GLT_Civilian_Middle_East11          |
+GLT_Civilian_Middle_East12          |
+GLT_Civilian_Middle_East13          |
+GLT_Civilian_Middle_East14          |
+GLT_Civilian_Middle_East15          |
