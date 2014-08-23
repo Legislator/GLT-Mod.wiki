@@ -2,7 +2,7 @@
 2.  [Backpacks GLT Flecktarn] (#backpacks-glt-flecktarn)
 3.  [Backpacks GLT Tropentarn] (#backpacks-glt-tropentarn)
 4.  [Backpacks GLT KSK] (#backpacks-glt-ksk)
-5.  [Backpacks Middle East] (#backpacks-middle-east]
+5.  [Backpacks Middle East] (#backpacks-middle-east)
 6.  [Backpacks GLT Nea Dimokratia] (#backpacks-ndk)
 7.  [Backpacks GLT Private Military Company] (#backpacks-pmc)
 8.  [Backpacks GLT USA] (#backpacks-usa)
