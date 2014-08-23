@@ -1,5 +1,6 @@
-2.  [Civilian Ambulance] (#civilian-ambulance)
+1.  [Civilian Ambulance] (#civilian-ambulance)
 2.  [Civilian Middle East] (#civilian-middle-east)
+3.  [Middle East Armed] (#middle-east-armed)
 
 Civilian Ambulance
 ------------------
@@ -35,3 +36,29 @@ GLT_Civilian_Middle_East12          |
 GLT_Civilian_Middle_East13          |
 GLT_Civilian_Middle_East14          |
 GLT_Civilian_Middle_East15          |
+
+
+Middle East Armed
+-----------------
+Path to File: \glt_units_men_civil_middle_east_armed\
+
+cfgVehicles                         |                 
+-----------                         |
+GLT_Middle_East_Ammobearer          |
+GLT_Middle_East_Autorifleman        |
+GLT_Middle_East_Engineer            |
+GLT_Middle_East_Exp_Specialist      |
+GLT_Middle_East_Grenadier           |
+GLT_Middle_East_Marksman            |
+GLT_Middle_East_Medical_Specialist  |
+GLT_Middle_East_Rifleman_AA         |
+GLT_Middle_East_Rifleman_AT         |
+GLT_Middle_East_Rifleman_LAT        |
+GLT_Middle_East_Rifleman1           |
+GLT_Middle_East_Rifleman2           |
+GLT_Middle_East_Rifleman3           |
+GLT_Middle_East_Rifleman4           |
+GLT_Middle_East_Rifleman5           |
+GLT_Middle_East_Rifleman6           |
+GLT_Middle_East_Sniper              |
+GLT_Middle_East_Teamleader          |
