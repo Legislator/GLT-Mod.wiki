@@ -2,9 +2,10 @@
 2.  [Backpacks GLT Flecktarn] (#backpacks-glt-flecktarn)
 3.  [Backpacks GLT Tropentarn] (#backpacks-glt-tropentarn)
 4.  [Backpacks GLT KSK] (#backpacks-glt-ksk)
-5.  [Backpacks GLT Nea Dimokratia] (#backpacks-ndk)
-6.  [Backpacks GLT Private Military Company] (#backpacks-pmc)
-7.  [Backpacks GLT USA] (#backpacks-usa)
+5.  [Backpacks Middle East] (#backpacks-middle-east]
+6.  [Backpacks GLT Nea Dimokratia] (#backpacks-ndk)
+7.  [Backpacks GLT Private Military Company] (#backpacks-pmc)
+8.  [Backpacks GLT USA] (#backpacks-usa)
 
 Backpacks Civil
 ---------------
@@ -122,6 +123,23 @@ GLT_Bergen_KSK_Engineer                  |
 GLT_Bergen_KSK_Exp                       |
 GLT_Bergen_KSK_Medic                     |
 GLT_Bergen_KSK_Sniper                    |
+
+Backpacks Middle East
+---------------------
+Path to File: \glt_items_backpacks_middle_east\
+
+cfgVehicles                              |
+-----------                              |
+GLT_AssaultPack_Marksman_MEA             |
+GLT_AssaultPack_Medic_MEA                |
+GLT_AssaultPack_Sniper_MEA               |
+GLT_TacticalPack_AA_MEA                  |
+GLT_TacticalPack_Ammo_MEA                |
+GLT_TacticalPack_ARM_MEA                 |
+GLT_TacticalPack_AT_MEA                  |
+GLT_TacticalPack_Eng_MEA                 |
+GLT_TacticalPack_Exp_MEA                 |
+GLT_TacticalPack_LAT_MEA                 |
 
 Backpacks Nea Dimokratia
 ------------------------
