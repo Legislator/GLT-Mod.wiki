@@ -1,4 +1,6 @@
 1.  [Headgear Civil] (#headgear-civil)
+2.  [Headgear CSAT] (#headgear-csat)
+3.  [Headgear GLT] (#headgear-glt)
 
 Headgear Civil
 --------------
@@ -56,9 +58,43 @@ GLT_Woolhat_Black                        | -
 GLT_Woolhat_Blk                          | GLT_Item_Woolhat_Black_Obj
 GLT_Woolhat_Brown                        | GLT_Item_Woolhat_Brown_Obj
 
+Headgear CSAT
+-------------
+Path to File: \glt_items_headgear_csat\
 
+cfgWeapons                               | cfgVehicles                             
+----------                               | -----------
+GLT_Helmet_CSAT                          | GLT_Helmet_CSAT_Obj
+GLT_Helmet_TKA                           | GLT_Helmet_TKA_Obj
 
+Headgear GLT
+------------
+Path to File: \glt_items_headgear_glt\
 
+cfgWeapons                               | cfgVehicles                             
+----------                               | -----------
+GLT_Beret                                | -
+GLT_Beret_Blue                           | -
+GLT_Booniehat_Flecktarn                  | -
+GLT_Cap_Patrol_Flecktarn                 | -
+GLT_Cap_Patrol_Tropentarn                | -
+GLT_Combat_Helmet                        | -
+GLT_Combat_Helmet_Black                  | -
+GLT_Combat_Helmet_Grass                  | -
+GLT_Combat_Helmet_Grass_Tropentarn       | -
+GLT_Combat_Helmet_Tropentarn             | -
+GLT_Helmet_Crew_Black                    | -
+GLT_Helmet_Crew_Flecktarn                | -
+GLT_Helmet_Crew_Tropentarn               | -
+GLT_Helmet_Light_Black                   | -
+GLT_Helmet_Light_Flecktarn               | -
+GLT_Helmet_Light_Tropentarn              | -
+GLT_Helmet_MICH_Black                    | -
+GLT_Helmet_MICH_Flecktarn                | -
+GLT_Helmet_MICH_Tropentarn               | -
+GLT_Helmet_Pilot_Jet                     | -
+GLT_Shemag_Green                         | -
 
-
-
+cfgGlasses                               | cfgVehicles                             
+----------                               | -----------
+GLT_Balaclava_G                          | -
