@@ -1,6 +1,9 @@
 1.  [Headgear Civil] (#headgear-civil)
 2.  [Headgear CSAT] (#headgear-csat)
 3.  [Headgear GLT] (#headgear-glt)
+4.  [Headgear Nea Dimokratia] (#headgear-ndk)
+5.  [Headgear Private Military Company] (#headgear-pmc)
+6.  [Headgear Victoria Divina] (#headgear-vid)
 
 Headgear Civil
 --------------
@@ -98,3 +101,36 @@ GLT_Shemag_Green                         | -
 cfgGlasses                               | cfgVehicles                             
 ----------                               | -----------
 GLT_Balaclava_G                          | -
+
+Headgear NDK
+------------
+Path to File: \glt_items_headgear_ndk\
+
+cfgWeapons                               | cfgVehicles                             
+----------                               | -----------
+GLT_Beret_Black_NDK                      | -
+GLT_Helmet_MICH_NDK                      | -
+GLT_Shemag_Red                           | -
+
+Headgear PMC
+------------
+Path to File: \glt_items_headgear_pmc\
+
+cfgWeapons                               | cfgVehicles                             
+----------                               | -----------
+GLT_Cap_Ion                              | -
+GLT_Helmet_Ion                           | -
+GLT_Helmet_Pilot_Ion                     | -
+
+
+Headgear VID
+------------
+Path to File: \glt_items_headgear_vid\
+
+cfgWeapons                               | cfgVehicles                             
+----------                               | -----------
+GLT_Beret_Blue_VID                       | -
+GLT_Beret_Camo_VID                       | -
+GLT_Beret_Gray_VID                       | -
+GLT_Beret_Red_VID                        | -
+GLT_Booniehat_VID                        | -
