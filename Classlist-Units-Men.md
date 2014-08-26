@@ -1,6 +1,7 @@
 1.  [Civilian Ambulance] (#civilian-ambulance)
-2.  [Civilian Middle East] (#civilian-middle-east)
-3.  [Middle East Armed] (#middle-east-armed)
+2.  [Civilian Euro] (#civilian-euro)
+3.  [Civilian Middle East] (#civilian-middle-east)
+4.  [Middle East Armed] (#middle-east-armed)
 
 Civilian Ambulance
 ------------------
@@ -14,6 +15,26 @@ GLT_Doctor3               |
 GLT_Doctor_Altis          |
 GLT_Doctor_Bloody         |
 GLT_Pilot_Ambulance       |
+
+Civilian Euro
+------------------
+Path to File: \glt_units_men_civil\
+
+cfgVehicles               |                 
+-----------               |
+GLT_Civilian_Euro1        |
+GLT_Civilian_Farmer1      |
+GLT_Civilian_Farmer2      |
+GLT_Civilian_Farmer3      |
+GLT_Civilian_Farmer4      |
+GLT_Civilian_Jogger1      |
+GLT_Civilian_Jogger2      |
+GLT_Civilian_Jogger3      |
+GLT_Civilian_Jogger4      |
+GLT_Civilian_Jogger5      |
+GLT_Civilian_Jogger6      |
+GLT_Pilot_Civil           |
+GLT_Priest                |
 
 Civilian Middle East
 --------------------
@@ -36,7 +57,21 @@ GLT_Civilian_Middle_East12          |
 GLT_Civilian_Middle_East13          |
 GLT_Civilian_Middle_East14          |
 GLT_Civilian_Middle_East15          |
-
+GLT_Civilian_Middle_East16          |
+GLT_Civilian_Middle_East17          |
+GLT_Civilian_Middle_East18          |
+GLT_Civilian_Middle_East19          |
+GLT_Civilian_Middle_East20          |
+GLT_Civilian_Middle_East21          |
+GLT_Civilian_Middle_East22          |
+GLT_Civilian_Middle_East23          |
+GLT_Civilian_Middle_East24          |
+GLT_Civilian_Middle_East25          |
+GLT_Civilian_Middle_East26          |
+GLT_Civilian_Middle_East27          |
+GLT_Civilian_Middle_East28          |
+GLT_Civilian_Middle_East29          |
+GLT_Civilian_Middle_East30          |
 
 Middle East Armed
 -----------------
