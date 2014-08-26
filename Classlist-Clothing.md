@@ -29,6 +29,12 @@ GLT_Clothes_Farmer3                      | -
 GLT_Clothes_Farmer4                      | -
 GLT_Clothes_Jeans1                       | GLT_Civilian_Jeans1_Clothes
 GLT_Clothes_Jeans2                       | -
+GLT_Clothes_Jogging1                     | -
+GLT_Clothes_Jogging2                     | -
+GLT_Clothes_Jogging3                     | -
+GLT_Clothes_Jogging4                     | -
+GLT_Clothes_Jogging5                     | -
+GLT_Clothes_Jogging6                     | -
 GLT_Clothes_Leather_Jacket               | -
 GLT_Clothes_Policeman_Altis              | -
 
