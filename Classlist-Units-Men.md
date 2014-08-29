@@ -33,8 +33,14 @@ GLT_Civilian_Jogger3      |
 GLT_Civilian_Jogger4      |
 GLT_Civilian_Jogger5      |
 GLT_Civilian_Jogger6      |
-GLT_Pilot_Civil           |
-GLT_Priest                |
+GLT_Civilian_Pilot        |
+GLT_Civilian_Priest       |
+GLT_Civilian_Rocker1      |
+GLT_Civilian_Rocker2      |
+GLT_Civilian_Rocker3      |
+GLT_Civilian_Rocker4      |
+GLT_Civilian_Suit1        |
+GLT_Civilian_Suit2        |
 
 Civilian Middle East
 --------------------
