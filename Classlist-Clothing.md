@@ -43,6 +43,14 @@ GLT_Clothes_Rocker3                      | -
 GLT_Clothes_Rocker4                      | -
 GLT_Clothes_Suit1                        | -
 GLT_Clothes_Suit2                        | -
+GLT_Clothes_Woodlander1                  | -
+GLT_Clothes_Woodlander2                  | -
+GLT_Clothes_Woodlander3                  | -
+GLT_Clothes_Woodlander4                  | -
+GLT_Clothes_Worker1                      | -
+GLT_Clothes_Worker2                      | -
+GLT_Clothes_Worker3                      | -
+GLT_Clothes_Worker4                      | -
 
 Clothes Civil Medic
 -------------------
