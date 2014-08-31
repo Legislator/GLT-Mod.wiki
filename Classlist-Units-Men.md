@@ -41,6 +41,14 @@ GLT_Civilian_Rocker3      |
 GLT_Civilian_Rocker4      |
 GLT_Civilian_Suit1        |
 GLT_Civilian_Suit2        |
+GLT_Civilian_Woodlander1  |
+GLT_Civilian_Woodlander2  |
+GLT_Civilian_Woodlander3  |
+GLT_Civilian_Woodlander4  |
+GLT_Civilian_Worker1      |
+GLT_Civilian_Worker2      |
+GLT_Civilian_Worker3      |
+GLT_Civilian_Worker4      |
 
 Civilian Middle East
 --------------------
