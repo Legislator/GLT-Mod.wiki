@@ -16,6 +16,7 @@ GLT_Bandanna_Blue                        | GLT_Item_Bandanna_Blue_Obj
 GLT_Bandanna_Green                       | GLT_Item_Bandanna_Green_Obj
 GLT_Bandanna_Pink                        | GLT_Item_Bandanna_Pink_Obj
 GLT_Bandanna_Red                         | GLT_Item_Bandanna_Red_Obj
+GLT_Bandanna_TTKSO                       | GLT_Item_Bandanna_TTKSO_Obj
 GLT_Bandanna_Yellow                      | GLT_Item_Bandanna_Yellow_Obj
 GLT_Booniehat_MrBanana                   | GLT_Item_Booniehat_MrBanana_Obj
 GLT_Booniehat_Orange                     | GLT_Item_Booniehat_Orange_Obj
