@@ -2,6 +2,7 @@
 2.  [Civilian Euro] (#civilian-euro)
 3.  [Civilian Middle East] (#civilian-middle-east)
 4.  [Middle East Armed] (#middle-east-armed)
+5.  [Soldiers ChDkz] (#soldiers-chdkz)
 
 Civilian Ambulance
 ------------------
@@ -111,3 +112,11 @@ GLT_Middle_East_Rifleman5           |
 GLT_Middle_East_Rifleman6           |
 GLT_Middle_East_Sniper              |
 GLT_Middle_East_Teamleader          |
+
+Soldiers ChDkz
+-----------------
+Path to File: \glt_units_men_chdkz\
+
+cfgVehicles                         |                 
+-----------                         |
+GLT_Rifleman1_Chdkz                 |
