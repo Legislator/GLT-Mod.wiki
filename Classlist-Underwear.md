@@ -1,16 +1,7 @@
 Index
 -----
-1.  [Underwear ChDkz] (#underwear-chdkz)
-2.  [Underwear Civilian] (#underwear-civilian)
-3.  [Underwear GLT] (#underwear-glt)
-
-Underwear ChDkz
----------------
-Path to Config: \glt_items_underwear_chdkz\
-
-cfgWeapons                   | 
------------                  |
-GLT_Underwear_ChDkz          |
+1.  [Underwear Civilian] (#underwear-civilian)
+2.  [Underwear GLT] (#underwear-glt)
 
 Underwear Civilian
 ------------------
