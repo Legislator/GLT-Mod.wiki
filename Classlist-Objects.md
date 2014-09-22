@@ -78,7 +78,7 @@ GLT_Tyre_Heap_Burning                    |
 
 Objects Military
 ----------------
-Path to Config: \glt_objects\glt_objects_military
+Path to Config: \glt_objects_military
 
 cfgVehicles                              |
 -----------                              |
@@ -91,6 +91,10 @@ GLT_Box_Supply                           |
 GLT_Box_Support                          |
 GLT_Box_Wps                              |
 GLT_Box_WpsSpecial                       |
+GLT_ChDkz_Box_Ammo                       |
+GLT_ChDkz_Box_Special                    |
+GLT_ChDkz_Box_Wps                        |
+GLT_ChDkz_Cache                          |
 GLT_Guerilla_Box_Ammo                    |
 GLT_Guerilla_Box_Special                 |
 GLT_Guerilla_Box_Wps                     |
