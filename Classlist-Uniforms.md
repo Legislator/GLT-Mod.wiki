@@ -43,6 +43,8 @@ Path to Config: \glt_items_uniforms_pmc\
 
 cfgWeapons                   | 
 -----------                  |
+GLT_Uniform_Ion              |
+GLT_Uniform_Pilot_Ion        |
 
 Uniforms Nea Dimokratia
 -----------------------
