@@ -2,7 +2,8 @@
 2.  [Civilian Euro] (#civilian-euro)
 3.  [Civilian Middle East] (#civilian-middle-east)
 4.  [Middle East Armed] (#middle-east-armed)
-5.  [Soldiers Nea Dimokratia] (#soldiers-ndk)
+5.  [Soldiers Ion Inc] (#soldiers-ion)
+6.  [Soldiers Nea Dimokratia] (#soldiers-ndk)
 
 Civilian Ambulance
 ------------------
@@ -112,6 +113,30 @@ GLT_Middle_East_Rifleman5           |
 GLT_Middle_East_Rifleman6           |
 GLT_Middle_East_Sniper              |
 GLT_Middle_East_Teamleader          |
+
+Soldiers Ion Inc
+----------------
+Path to File: \glt_units_men_pmc\
+
+cfgVehicles                         |                 
+-----------                         |
+GLT_PMC_AT                          |
+GLT_PMC_Autorifleman                |
+GLT_PMC_Bodyguard                   |
+GLT_PMC_Bodyguard2                  |
+GLT_PMC_Engineer                    |
+GLT_PMC_Explosive_Specialist        |
+GLT_PMC_Grenadier                   |
+GLT_PMC_Heavy_MG                    |
+GLT_PMC_Medic                       |
+GLT_PMC_Operator                    |
+GLT_PMC_Pilot                       |
+GLT_PMC_Rifleman                    |
+GLT_PMC_Security1                   |
+GLT_PMC_Security2                   |
+GLT_PMC_Sniper                      |
+GLT_PMC_Tactical_Specialist         |
+GLT_PMC_Teamleader                  |
 
 Soldiers Nea Dimokratia
 -----------------------
