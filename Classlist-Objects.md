@@ -22,12 +22,10 @@ GLT_Sign_FOS_Bismarck                    |
 
 Objects Camping
 ---------------
-Path to Config: \glt_objects\glt_objects_camping\
+Path to Config: \glt_objects_camping\
 
 cfgVehicles                              |
 -----------                              |
-GLT_Tent_A_Flecktarn                     |
-GLT_Tent_A_Tropentarn                    |
 GLT_Tent_Round_Blue                      |
 GLT_Tent_Round_Blue_Damaged              |
 GLT_Tent_Round_Cyan                      |
@@ -40,7 +38,7 @@ GLT_Tent_Round_Yellow                    |
 
 Objects Dead
 ------------
-Path to Config: \glt_objects\glt_objects_dead\
+Path to Config: \glt_objects_dead\
 
 cfgVehicles                              |
 -----------                              |
@@ -61,7 +59,7 @@ GLT_Flies2                               |
 
 Objects Electronic
 ------------------
-Path to Config: \glt_objects\glt_objects_electronic\
+Path to Config: \glt_objects_electronic\
 
 cfgVehicles                              |
 -----------                              |
@@ -69,7 +67,7 @@ GLT_Small_TV                             |
 
 Objects Industrial
 ------------------
-Path to Config: \glt_objects\glt_objects_industrial\
+Path to Config: \glt_objects_industrial\
 
 cfgVehicles                              |
 -----------                              |
@@ -78,10 +76,11 @@ GLT_Tyre_Heap_Burning                    |
 
 Objects Military
 ----------------
-Path to Config: \glt_objects_military
+Path to Config: \glt_objects_military\
 
 cfgVehicles                              |
 -----------                              |
+GLT_Barricade                            |
 GLT_Box_Ammo                             |
 GLT_Box_AmmoOrd                          |
 GLT_Box_AmmoVeh                          |
@@ -95,17 +94,27 @@ GLT_ChDkz_Box_Ammo                       |
 GLT_ChDkz_Box_Special                    |
 GLT_ChDkz_Box_Wps                        |
 GLT_ChDkz_Cache                          |
+GLT_Container_Net_Small                  |
+GLT_Container_Net_Small2                 |
+GLT_Containers_Net_Small                 |
 GLT_Guerilla_Box_Ammo                    |
 GLT_Guerilla_Box_Special                 |
 GLT_Guerilla_Box_Wps                     |
 GLT_Guerilla_Cache                       |
+GLT_Power_Generator                      |
+GLT_Power_Generator_ChDkz                |
+GLT_Power_Generator_Desert               |
+GLT_Power_Generator_Ruins                |
 GLT_Steerable_Parachute_Flecktarn        |
 GLT_Steerable_Parachute_KSK              |
 GLT_Steerable_Parachute_Tropentarn       |
+GLT_Tent_A_Flecktarn                     |
+GLT_Tent_A_Guerilla                      |
+GLT_Tent_A_Tropentarn                    |
 
 Objects Wrecks
 --------------
-Path to Config: \glt_objects\glt_objects_wrecks
+Path to Config: \glt_objects_wrecks\
 
 cfgVehicles                              |
 -----------                              |
