@@ -1,8 +1,67 @@
+1.  [Clothes + Units] (#clothes-units)
+2.  [Objects] (#clothes-civil-medic)
+3.  [Structures] (#clothes-middle-east)
+4.  [Weapons] (#clothes-survivors)
+5.  [Wrecks] (#wrecks)
+
+Clothes + Units
+---------------
+
+Arma 2 Classname               | Arma 3 / GLT Mod Classname
+----------------               | --------------------------
+Assistant                      | GLT_Clothes_Doctor2
+Citizen1                       | GLT_Clothes_Leather_Jacket
+Citizen2                       | not available yet
+Citizen3                       | not available yet
+Citizen4                       | not available yet
+Doctor                         | GLT_Clothes_Doctor1
+Functionary1                   | GLT_Clothes_Suit1
+Functionary2                   | GLT_Clothes_Suit2
+Ins_Bardak                     | GLT_Uniform_ChDkz2
+Ins_Commander                  | not available yet
+Ins_Lopotev                    | GLT_Clothes_Jogging1
+Ins_Soldier_1                  | GLT_Uniform_ChDkz1
+Ins_Soldier_2                  | GLT_Uniform_ChDkz3
+Ins_Soldier_AT                 | GLT_Uniform_ChDkz4
+Ins_Soldier_Pilot              | GLT_Clothes_Pilot
+Ins_Villager1                  | GLT_Clothes_Farmer1 + 
+Ins_Villager2                  | GLT_Clothes_Farmer2 +
+Ins_Villager3                  | GLT_Clothes_Farmer3 + 
+Ins_Villager4                  | GLT_Clothes_Farmer4 + 
+Ins_Woodlander1                | GLT_Clothes_Woodlander1 + 
+Ins_Woodlander2                | GLT_Clothes_Woodlander2 + 
+Ins_Woodlander3                | GLT_Clothes_Woodlander3 + 
+Ins_Woodlander4                | GLT_Clothes_Woodlander4 + 
+Ins_Worker1                    | GLT_Clothes_Worker1 +
+Ins_Worker2                    | GLT_Clothes_Worker2 +
+Ins_Worker3                    | GLT_Clothes_Worker3 +
+Ins_Worker4                    | GLT_Clothes_Worker4 +
+Policeman                      | not available yet
+Priest                         | GLT_Clothes_Priest
+Profiteer1                     | not available yet
+Profiteer2                     | not available yet
+Profiteer3                     | not available yet
+Profiteer4                     | not available yet
+RU_Rocker1                     | GLT_Clothes_Rocker1
+RU_Rocker2                     | GLT_Clothes_Rocker2
+RU_Rocker3                     | GLT_Clothes_Rocker3
+RU_Rocker4                     | GLT_Clothes_Rocker4
+SchoolTeacher                  | not available yet
+
+**All Takistani civilians have been splitted into those clothing parts:**
+_GLT_Clothes_Middle_East1_ upcounting to _GLT_Clothes_Middle_East30_
+_GLT_Hat_MiddleEast_Small1_ upcounting to _GLT_Hat_MiddleEast_Small3_
+_GLT_Hat_MiddleEast1_ upcounting to _GLT_Hat_MiddleEast5_
+resulting in _GLT_Civilian_Middle_East1_ upcounting to _GLT_Civilian_Middle_East30_
+
+
+Objects
+-------
+
 Arma 2 Classname               | Arma 3 / GLT Mod Classname
 ----------------               | --------------------------
 Body                           | GLT_Body_Dead
-C130J_wreck_EP1                | GLT_Wreck_C130J
-Camp                           | GLT_Tent
+Camp                           | not available yet
 Fort_Barricade                 | GLT_Barricade
 GuerillaCacheBox               | GLT_Guerilla_Cache
 Hanged                         | GLT_Hanged
@@ -19,5 +78,33 @@ PowGen_Big                     | GLT_Power_Generator
 PowGen_Big_EP1                 | GLT_Power_Generator_Desert
 SmallTV                        | GLT_Small_TV
 SpecialWeaponsBox              | GLT_Guerilla_Box_Special
+
+
+Structures
+----------
+
+Arma 2 Classname               | Arma 3 / GLT Mod Classname
+----------------               | --------------------------
+Land_A_GeneralStore_01         | not available yet
+Land_A_GeneralStore_01a        | not available yet
+
+
+Weapons
+-------
+
+Arma 2 Classname               | Arma 3 / GLT Mod Classname
+----------------               | --------------------------
+AKS_GOLD                       | GLT_AK47S_Gold
+Huntingrifle                   | GLT_Huntingrifle
+LeeEnfield                     | GLT_Lee_Enfield
+
+
+Wrecks
+------
+
+Arma 2 Classname               | Arma 3 / GLT Mod Classname
+----------------               | --------------------------
+C130J_wreck_EP1                | GLT_Wreck_C130J
 UH1Wreck                       | GLT_UH1Y_Wreck
--                              | GLT_BVP_Wreck
+unknown                        | GLT_BVP_Wreck
+
