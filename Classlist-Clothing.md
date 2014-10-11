@@ -37,7 +37,9 @@ GLT_Clothes_Jogging4                     | -
 GLT_Clothes_Jogging5                     | -
 GLT_Clothes_Jogging6                     | -
 GLT_Clothes_Leather_Jacket               | -
+GLT_Clothes_Pilot                        | -
 GLT_Clothes_Policeman_Altis              | -
+GLT_Clothes_Priest                       | -
 GLT_Clothes_Rocker1                      | -
 GLT_Clothes_Rocker2                      | -
 GLT_Clothes_Rocker3                      | -
