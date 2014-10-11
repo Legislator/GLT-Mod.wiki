@@ -1,0 +1,23 @@
+Arma 2 Classname               | Arma 3 / GLT Mod Classname
+----------------               | --------------------------
+Body                           | GLT_Body_Dead
+C130J_wreck_EP1                | GLT_Wreck_C130J
+Camp                           | GLT_Tent
+Fort_Barricade                 | GLT_Barricade
+GuerillaCacheBox               | GLT_Guerilla_Cache
+Hanged                         | GLT_Hanged
+Hanged_MD                      | GLT_Hangar_Doctor
+Land_A_tent                    | GLT_Tent_A_Guerilla
+LocalBasicAmmunitionBox        | GLT_Guerilla_Box_Ammo
+LocalBasicWeaponsBox           | GLT_Guerilla_Box_Wps
+Mash                           | GLT_Tent_Mash
+Mass_grave                     | GLT_Mass_Grave
+Misc_cargo_cont_net1           | GLT_Container_Net_Small
+Misc_cargo_cont_net2           | GLT_Container_Net_Small2
+Misc_cargo_cont_net3           | GLT_Containers_Net_Small
+PowGen_Big                     | GLT_Power_Generator
+PowGen_Big_EP1                 | GLT_Power_Generator_Desert
+SmallTV                        | GLT_Small_TV
+SpecialWeaponsBox              | GLT_Guerilla_Box_Special
+UH1Wreck                       | GLT_UH1Y_Wreck
+-                              | GLT_BVP_Wreck
