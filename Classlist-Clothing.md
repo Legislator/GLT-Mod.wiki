@@ -86,6 +86,21 @@ GLT_Clothes_Middle_East12                | -
 GLT_Clothes_Middle_East13                | -
 GLT_Clothes_Middle_East14                | -
 GLT_Clothes_Middle_East15                | -
+GLT_Clothes_Middle_East16                | -
+GLT_Clothes_Middle_East17                | -
+GLT_Clothes_Middle_East18                | -
+GLT_Clothes_Middle_East19                | -
+GLT_Clothes_Middle_East20                | -
+GLT_Clothes_Middle_East21                | -
+GLT_Clothes_Middle_East22                | -
+GLT_Clothes_Middle_East23                | -
+GLT_Clothes_Middle_East24                | -
+GLT_Clothes_Middle_East25                | -
+GLT_Clothes_Middle_East26                | -
+GLT_Clothes_Middle_East27                | -
+GLT_Clothes_Middle_East28                | -
+GLT_Clothes_Middle_East29                | -
+GLT_Clothes_Middle_East30                | -
 
 Clothes Survivors
 -------------
