@@ -17,6 +17,7 @@ Citizen4                       | not available yet
 Doctor                         | GLT_Clothes_Doctor1
 Functionary1                   | GLT_Clothes_Suit1
 Functionary2                   | GLT_Clothes_Suit2
+GUE_Commander                  | GLT_Hat_Cowboy_Brown
 Ins_Bardak                     | GLT_Uniform_ChDkz2
 Ins_Commander                  | not available yet
 Ins_Lopotev                    | GLT_Clothes_Jogging1
@@ -24,18 +25,18 @@ Ins_Soldier_1                  | GLT_Uniform_ChDkz1
 Ins_Soldier_2                  | GLT_Uniform_ChDkz3
 Ins_Soldier_AT                 | GLT_Uniform_ChDkz4
 Ins_Soldier_Pilot              | GLT_Clothes_Pilot
-Ins_Villager1                  | GLT_Clothes_Farmer1 + 
-Ins_Villager2                  | GLT_Clothes_Farmer2 +
-Ins_Villager3                  | GLT_Clothes_Farmer3 + 
-Ins_Villager4                  | GLT_Clothes_Farmer4 + 
-Ins_Woodlander1                | GLT_Clothes_Woodlander1 + 
-Ins_Woodlander2                | GLT_Clothes_Woodlander2 + 
-Ins_Woodlander3                | GLT_Clothes_Woodlander3 + 
-Ins_Woodlander4                | GLT_Clothes_Woodlander4 + 
-Ins_Worker1                    | GLT_Clothes_Worker1 +
-Ins_Worker2                    | GLT_Clothes_Worker2 +
-Ins_Worker3                    | GLT_Clothes_Worker3 +
-Ins_Worker4                    | GLT_Clothes_Worker4 +
+Ins_Villager1                  | GLT_Clothes_Farmer1 + GLT_Hat_Farmer1
+Ins_Villager2                  | GLT_Clothes_Farmer2 + GLT_Hat_Farmer2
+Ins_Villager3                  | GLT_Clothes_Farmer3 + GLT_Hat_Farmer3
+Ins_Villager4                  | GLT_Clothes_Farmer4 + GLT_Hat_Farmer4
+Ins_Woodlander1                | GLT_Clothes_Woodlander1 + GLT_Woolhat_Brown
+Ins_Woodlander2                | GLT_Clothes_Woodlander2 + GLT_Woolhat_Brown
+Ins_Woodlander3                | GLT_Clothes_Woodlander3 + GLT_Woolhat_Blk
+Ins_Woodlander4                | GLT_Clothes_Woodlander4 + GLT_Woolhat_Brown
+Ins_Worker1                    | GLT_Clothes_Worker1 
+Ins_Worker2                    | GLT_Clothes_Worker2 
+Ins_Worker3                    | GLT_Clothes_Worker3 
+Ins_Worker4                    | GLT_Clothes_Worker4 
 Policeman                      | not available yet
 Priest                         | GLT_Clothes_Priest
 Profiteer1                     | not available yet
@@ -47,6 +48,7 @@ RU_Rocker2                     | GLT_Clothes_Rocker2
 RU_Rocker3                     | GLT_Clothes_Rocker3
 RU_Rocker4                     | GLT_Clothes_Rocker4
 SchoolTeacher                  | not available yet
+TK_Soldier_AR_EP1              | GLT_Helmet_TKA
 
 **All Takistani civilians have been splitted into those clothing parts:**
 _GLT_Clothes_Middle_East1_ upcounting to _GLT_Clothes_Middle_East30_
@@ -54,6 +56,7 @@ _GLT_Hat_MiddleEast_Small1_ upcounting to _GLT_Hat_MiddleEast_Small3_
 _GLT_Hat_MiddleEast1_ upcounting to _GLT_Hat_MiddleEast5_
 resulting in _GLT_Civilian_Middle_East1_ upcounting to _GLT_Civilian_Middle_East30_
 
+CDF units are 
 
 Objects
 -------
@@ -62,6 +65,7 @@ Arma 2 Classname               | Arma 3 / GLT Mod Classname
 ----------------               | --------------------------
 Body                           | GLT_Body_Dead
 Camp                           | not available yet
+FlagCarrierINS                 | GLT_FlagCarrier_ChDkz
 Fort_Barricade                 | GLT_Barricade
 GuerillaCacheBox               | GLT_Guerilla_Cache
 Hanged                         | GLT_Hanged
