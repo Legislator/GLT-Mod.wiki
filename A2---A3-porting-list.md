@@ -56,7 +56,7 @@ _GLT_Hat_MiddleEast_Small1_ upcounting to _GLT_Hat_MiddleEast_Small3_
 _GLT_Hat_MiddleEast1_ upcounting to _GLT_Hat_MiddleEast5_
 resulting in _GLT_Civilian_Middle_East1_ upcounting to _GLT_Civilian_Middle_East30_
 
-CDF units are 
+CDF units are planned, maybe New Takistani Army as well.
 
 Objects
 -------
