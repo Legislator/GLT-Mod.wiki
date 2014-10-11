@@ -164,7 +164,7 @@ Path to File: \glt_items_backpacks_pmc\
 
 cfgVehicles                              |
 -----------                              |
-GLT_Backpack_Engineer_PMC                |
+GLT_Backpack_LAT_PMC                     |
 GLT_FieldPack_Black_AA                   |
 GLT_FieldPack_Black_Sniper               |
 
