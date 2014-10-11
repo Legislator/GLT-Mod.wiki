@@ -108,9 +108,11 @@ GLT_Power_Generator_Ruins                |
 GLT_Steerable_Parachute_Flecktarn        |
 GLT_Steerable_Parachute_KSK              |
 GLT_Steerable_Parachute_Tropentarn       |
+GLT_Tent                                 |
 GLT_Tent_A_Flecktarn                     |
 GLT_Tent_A_Guerilla                      |
 GLT_Tent_A_Tropentarn                    |
+GLT_Tent_Mash                            |
 
 Objects Wrecks
 --------------
@@ -119,4 +121,5 @@ Path to Config: \glt_objects_wrecks\
 cfgVehicles                              |
 -----------                              |
 GLT_BVP_Wreck                            |
+GLT_UH1Y_Wreck                           |
 GLT_Wreck_C130J                          |
