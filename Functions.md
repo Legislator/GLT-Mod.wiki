@@ -4,6 +4,7 @@ GLT_fnc_Crate
 -------------
 
 <code>nul = [this, <string>] spawn GLT_fnc_Crate;</code>
+
 Possible strings are
 * aaf_launchers
 * aaf_weapons
