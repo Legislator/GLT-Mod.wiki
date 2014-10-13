@@ -1,7 +1,7 @@
 1.  [Clothes + Units] (#clothes-units)
-2.  [Objects] (#clothes-civil-medic)
-3.  [Structures] (#clothes-middle-east)
-4.  [Weapons] (#clothes-survivors)
+2.  [Objects] (#objects)
+3.  [Structures] (#structures)
+4.  [Weapons] (#weapons)
 5.  [Wrecks] (#wrecks)
 
 Clothes + Units
