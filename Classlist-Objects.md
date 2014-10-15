@@ -26,6 +26,7 @@ Path to Config: \glt_objects_camping\
 
 cfgVehicles                              |
 -----------                              |
+GLT_Bench1                               |
 GLT_Tent_Round_Blue                      |
 GLT_Tent_Round_Blue_Damaged              |
 GLT_Tent_Round_Cyan                      |
@@ -97,6 +98,7 @@ GLT_ChDkz_Cache                          |
 GLT_Container_Net_Small                  |
 GLT_Container_Net_Small2                 |
 GLT_Containers_Net_Small                 |
+GLT_Crate_Wood                           |
 GLT_Guerilla_Box_Ammo                    |
 GLT_Guerilla_Box_Special                 |
 GLT_Guerilla_Box_Wps                     |
