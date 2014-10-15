@@ -31,7 +31,12 @@ A list of valid composition classnames is:
 * glt_bunkerSmall01_aaf
 * glt_bunkerSmall01_csat
 * glt_bunkerSmall01_us
+* glt_camp1
 * glt_camp1_chdkz
+* glt_camp1_tropentarn
+* glt_camp1_us
+* glt_camp2_chdkz
+* glt_camp2_us
 * glt_camp3
 * glt_camp3_a3
 * glt_camp4
