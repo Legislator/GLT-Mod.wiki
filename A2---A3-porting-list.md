@@ -68,6 +68,7 @@ Camp                           | GLT_Tent
 FlagCarrierINS                 | GLT_FlagCarrier_ChDkz
 Fort_Barricade                 | GLT_Barricade
 Fort_Crate_wood                | GLT_Crate_Wood
+Fort_EnvelopeBig               | GLT_Fort_Envelope_Big
 GuerillaCacheBox               | GLT_Guerilla_Cache
 Hanged                         | GLT_Hanged
 Hanged_MD                      | GLT_Hanged_Doctor
