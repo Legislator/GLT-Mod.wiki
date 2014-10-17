@@ -70,7 +70,7 @@ Fort_Barricade                 | GLT_Barricade
 Fort_Crate_wood                | GLT_Crate_Wood
 GuerillaCacheBox               | GLT_Guerilla_Cache
 Hanged                         | GLT_Hanged
-Hanged_MD                      | GLT_Hangar_Doctor
+Hanged_MD                      | GLT_Hanged_Doctor
 Land_A_tent                    | GLT_Tent_A_Guerilla
 Land_Antenna                   | GLT_Antenna
 Land_WoodenRamp                | GLT_Wooden_Ramp
