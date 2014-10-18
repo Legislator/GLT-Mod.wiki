@@ -82,6 +82,8 @@ GLT_Barrel_Red                           |
 GLT_Barrel_Yellow                        |
 GLT_Barrels                              |
 GLT_CratesWooden_Food                    |
+GLT_Ind_TankSmall                        |
+GLT_Ind_TankSmall_Ruins                  |
 GLT_Tyre_Heap_Burning                    |
 
 Objects Military
