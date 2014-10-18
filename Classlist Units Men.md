@@ -3,9 +3,11 @@
 3.  [Civilian Euro] (#civilian-euro)
 4.  [Civilian Funshirts] (#civilian-fun)
 5.  [Civilian Middle East] (#civilian-middle-east)
-6.  [Middle East Armed] (#middle-east-armed)
-7.  [Soldiers Ion Inc] (#soldiers-ion)
-8.  [Soldiers Nea Dimokratia] (#soldiers-ndk)
+6.  [Civilian Police] (#civilian-police)
+7.  [Civilian Survivors] (#civilian-survivors)
+8.  [Middle East Armed] (#middle-east-armed)
+9.  [Soldiers Ion Inc] (#soldiers-ion)
+10.  [Soldiers Nea Dimokratia] (#soldiers-ndk)
 
 Civilian Ambulance
 ------------------
@@ -20,7 +22,7 @@ GLT_Doctor_Altis          |
 GLT_Doctor_Bloody         |
 GLT_Pilot_Ambulance       |
 
-Civilian Banidts
+Civilian Bandits
 ----------------
 Path to File: \glt_units_men_civil\glt_units_men_civil_bandits\
 
@@ -172,6 +174,33 @@ GLT_Civilian_Middle_East27          |
 GLT_Civilian_Middle_East28          |
 GLT_Civilian_Middle_East29          |
 GLT_Civilian_Middle_East30          |
+
+Civilian Police
+---------------
+Path to File: \glt_units_men_civil\glt_units_men_civil_police\
+
+cfgVehicles                         |                 
+-----------                         |
+GLT_Policeman_Altis                 |
+GLT_Policeman_Altis_Medic           |
+GLT_Policeman_Altis_Officer         |
+GLT_Policeman_Altis_Sniper          |
+GLT_Policeman2_Altis                |
+
+Civilian Survivors
+------------------
+Path to File: \glt_units_men_civil\glt_units_men_civil_survivors\
+
+cfgVehicles               |                 
+-----------               |
+GLT_Survivor_01           |
+GLT_Survivor_02           |
+GLT_Survivor_03           |
+GLT_Survivor_04           |
+GLT_Survivor_05           |
+GLT_Survivor_06           |
+GLT_Survivor_07           |
+GLT_Survivor_08           |
 
 Middle East Armed
 -----------------
