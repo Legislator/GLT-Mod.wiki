@@ -7,6 +7,9 @@ East   | NDK               | Infantry      | GLT_NDK_InfSquad_Weapons
 East   | NDK               | Infantry      | GLT_NDK_InfTeam
 East   | NDK               | Infantry      | GLT_NDK_InfTeam_AA
 East   | NDK               | Infantry      | GLT_NDK_InfTeam_AT
+
+Side   | Faction           | main group    | group  
+----   | -------           | ----------    | -----
 Indep  | CIV_F             | Infantry      | GLT_Armed_Civilians_Squad
 Indep  | CIV_F             | Infantry      | GLT_Armed_Civilians_Squad2
 Indep  | CIV_F             | Infantry      | GLT_Armed_Civilians_Patrol1
