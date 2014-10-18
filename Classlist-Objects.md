@@ -72,6 +72,15 @@ Path to Config: \glt_objects_industrial\
 
 cfgVehicles                              |
 -----------                              |
+GLT_Barrel_Black                         |
+GLT_Barrel_Blue                          |
+GLT_Barrel_Green                         |
+GLT_Barrel_Green2                        |
+GLT_Barrel_Green_Rusty                   |
+GLT_Barrel_Milk                          |
+GLT_Barrel_Red                           |
+GLT_Barrel_Yellow                        |
+GLT_Barrels                              |
 GLT_CratesWooden_Food                    |
 GLT_Tyre_Heap_Burning                    |
 
