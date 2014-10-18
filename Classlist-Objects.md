@@ -102,9 +102,15 @@ GLT_Box_Supply                           |
 GLT_Box_Support                          |
 GLT_Box_Wps                              |
 GLT_Box_WpsSpecial                       |
+GLT_CamoNet_BLUFOR_big_F_Stable          |
 GLT_CamoNet_BLUFOR_F_Stable              |
+GLT_CamoNet_BLUFOR_open_F_Stable         |
+GLT_CamoNet_INDP_big_F_Stable            |
 GLT_CamoNet_INDP_F_Stable                |
+GLT_CamoNet_INDP_open_F_Stable           |
+GLT_CamoNet_OPFOR_big_F_Stable           |
 GLT_CamoNet_OPFOR_F_Stable               |
+GLT_CamoNet_OPFOR_open_F_Stable          |
 GLT_ChDkz_Box_Ammo                       |
 GLT_ChDkz_Box_Special                    |
 GLT_ChDkz_Box_Wps                        |
