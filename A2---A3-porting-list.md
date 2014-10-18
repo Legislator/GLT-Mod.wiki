@@ -77,6 +77,8 @@ Hanged                         | GLT_Hanged
 Hanged_MD                      | GLT_Hanged_Doctor
 Land_A_tent                    | GLT_Tent_A_Guerilla
 Land_Antenna                   | GLT_Antenna
+Land_Ind_TankSmall2            | GLT_Ind_TankSmall
+Land_Ind_TankSmall_ruins       | GLT_Ind_TankSmall_Ruins
 Land_WoodenRamp                | GLT_Wooden_Ramp
 LocalBasicAmmunitionBox        | GLT_Guerilla_Box_Ammo
 LocalBasicWeaponsBox           | GLT_Guerilla_Box_Wps
