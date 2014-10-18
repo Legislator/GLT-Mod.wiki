@@ -102,6 +102,9 @@ GLT_Box_Supply                           |
 GLT_Box_Support                          |
 GLT_Box_Wps                              |
 GLT_Box_WpsSpecial                       |
+GLT_CamoNet_BLUFOR_F_Stable              |
+GLT_CamoNet_INDP_F_Stable                |
+GLT_CamoNet_OPFOR_F_Stable               |
 GLT_ChDkz_Box_Ammo                       |
 GLT_ChDkz_Box_Special                    |
 GLT_ChDkz_Box_Wps                        |
@@ -110,6 +113,8 @@ GLT_Container_Net_Small                  |
 GLT_Container_Net_Small2                 |
 GLT_Containers_Net_Small                 |
 GLT_Crate_Wood                           |
+GLT_Fort_Envelope_Big                    |
+GLT_GuardShed                            |
 GLT_Guerilla_Box_Ammo                    |
 GLT_Guerilla_Box_Special                 |
 GLT_Guerilla_Box_Wps                     |
@@ -126,6 +131,7 @@ GLT_Tent_A_Flecktarn                     |
 GLT_Tent_A_Guerilla                      |
 GLT_Tent_A_Tropentarn                    |
 GLT_Tent_Mash                            |
+GLT_Wooden_Ramp                          |
 
 Objects Wrecks
 --------------
