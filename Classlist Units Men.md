@@ -1,9 +1,11 @@
 1.  [Civilian Ambulance] (#civilian-ambulance)
-2.  [Civilian Euro] (#civilian-euro)
-3.  [Civilian Middle East] (#civilian-middle-east)
-4.  [Middle East Armed] (#middle-east-armed)
-5.  [Soldiers Ion Inc] (#soldiers-ion)
-6.  [Soldiers Nea Dimokratia] (#soldiers-ndk)
+2.  [Civilian Bandits] (#civilian-bandits)
+3.  [Civilian Euro] (#civilian-euro)
+4.  [Civilian Funshirts] (#civilian-fun)
+5.  [Civilian Middle East] (#civilian-middle-east)
+6.  [Middle East Armed] (#middle-east-armed)
+7.  [Soldiers Ion Inc] (#soldiers-ion)
+8.  [Soldiers Nea Dimokratia] (#soldiers-ndk)
 
 Civilian Ambulance
 ------------------
@@ -17,6 +19,22 @@ GLT_Doctor3               |
 GLT_Doctor_Altis          |
 GLT_Doctor_Bloody         |
 GLT_Pilot_Ambulance       |
+
+Civilian Banidts
+----------------
+Path to File: \glt_units_men_civil\glt_units_men_civil_bandits\
+
+cfgVehicles               |                 
+-----------               |
+GLT_Bandit_01             |
+GLT_Bandit_02             |
+GLT_Bandit_03             |
+GLT_Bandit_04             |
+GLT_Bandit_05             |
+GLT_Bandit_06             |
+GLT_Bandit_07             |
+GLT_Warlord               |
+GLT_Judas_the_Priest      |
 
 Civilian Euro
 ------------------
@@ -51,6 +69,68 @@ GLT_Civilian_Worker1      |
 GLT_Civilian_Worker2      |
 GLT_Civilian_Worker3      |
 GLT_Civilian_Worker4      |
+
+Civilian Fun Shirts
+-------------------
+Path to File: \glt_units_men_civil\glt_units_men_civil_fun\
+
+cfgVehicles                 |                 
+-----------                 |
+GLT_Civilian_ArmA3          |
+GLT_Civilian_ArmA3_Armed    |
+GLT_Civilian_Arrow          |
+GLT_Civilian_Banana         |
+GLT_Civilian_Banana_Armed   |
+GLT_Civilian_Beach          |
+GLT_Civilian_Beach_Armed    |
+GLT_Civilian_BeavisButthead |
+GLT_Civilian_BeavisButthead_Armed |
+GLT_Civilian_Beer           |
+GLT_Civilian_Bug            |
+GLT_Civilian_Bug_Armed      |
+GLT_Civilian_Cars           |
+GLT_Civilian_CPIO           |
+GLT_Civilian_CPIO_Armed     |
+GLT_Civilian_Day            |
+GLT_Civilian_Day_Armed      |
+GLT_Civilian_DayZ           |
+GLT_Civilian_DayZ_Armed     |
+GLT_Civilian_Dead           |
+GLT_Civilian_Engineer       |
+GLT_Civilian_Engineer_Armed |
+GLT_Civilian_Freeman        |
+GLT_Civilian_Friendly       |
+GLT_Civilian_GoB1           |
+GLT_Civilian_GoB2           |
+GLT_Civilian_GoB3           |
+GLT_Civilian_GoB4           |
+GLT_Civilian_GoB5           |
+GLT_Civilian_GoB6           |
+GLT_Civilian_GoB7           |
+GLT_Civilian_GoB8           |
+GLT_Civilian_Greece         |
+GLT_Civilian_Greece_Armed   |
+GLT_Civilian_Grenade        |
+GLT_Civilian_Grenade_Armed  |
+GLT_Civilian_Grumpy         |
+GLT_Civilian_Grumpy_Armed   |
+GLT_Civilian_Imperial       |
+GLT_Civilian_Kickme         |
+GLT_Civilian_Kickme_Armed   |
+GLT_Civilian_MADSIN         |
+GLT_Civilian_MADSIN_Armed   |
+GLT_Civilian_Medic          |
+GLT_Civilian_Medic_Armed    |
+GLT_Civilian_NoMaam         |
+GLT_Civilian_NoMaam_Armed   |
+GLT_Civilian_Scientist      |
+GLT_Civilian_Spongebob      |
+GLT_Civilian_Stupid         |
+GLT_Civilian_Stupid_Armed   |
+GLT_Civilian_Wedding        |
+
+
+
 
 Civilian Middle East
 --------------------
