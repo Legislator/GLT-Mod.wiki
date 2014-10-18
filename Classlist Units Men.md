@@ -78,6 +78,12 @@ cfgVehicles                 |
 -----------                 |
 GLT_Civilian_ArmA3          |
 GLT_Civilian_ArmA3_Armed    |
+GLT_Civilian_Armed1         |
+GLT_Civilian_Armed2         |
+GLT_Civilian_Armed3         |
+GLT_Civilian_Armed4         |
+GLT_Civilian_Armed5         |
+GLT_Civilian_Armed6         |
 GLT_Civilian_Arrow          |
 GLT_Civilian_Banana         |
 GLT_Civilian_Banana_Armed   |
@@ -123,14 +129,12 @@ GLT_Civilian_Medic          |
 GLT_Civilian_Medic_Armed    |
 GLT_Civilian_NoMaam         |
 GLT_Civilian_NoMaam_Armed   |
+GLT_Civilian_Pilot_Armed    |
 GLT_Civilian_Scientist      |
 GLT_Civilian_Spongebob      |
 GLT_Civilian_Stupid         |
 GLT_Civilian_Stupid_Armed   |
 GLT_Civilian_Wedding        |
-
-
-
 
 Civilian Middle East
 --------------------
