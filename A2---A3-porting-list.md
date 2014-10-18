@@ -63,6 +63,9 @@ Objects
 
 Arma 2 Classname               | Arma 3 / GLT Mod Classname
 ----------------               | --------------------------
+Barrel1                        | GLT_Barrel_Red
+Barrel4                        | GLT_Barrel_Black
+Barrel5                        | GLT_Barrel_Green
 Body                           | GLT_Body_Dead
 Camp                           | GLT_Tent
 FlagCarrierINS                 | GLT_FlagCarrier_ChDkz
