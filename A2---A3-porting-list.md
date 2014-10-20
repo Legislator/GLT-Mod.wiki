@@ -10,6 +10,8 @@ Clothes + Units
 Arma 2 Classname               | Arma 3 / GLT Mod Classname
 ----------------               | --------------------------
 Assistant                      | GLT_Clothes_Doctor2
+CDF_Commander                  | GLT_Uniform2_CDF + GLT_Military_Cap_CDF
+CDF_Soldier                    | GLT_Uniform1_CDF + GLT_Helmet_CDF
 Citizen1                       | GLT_Clothes_Leather_Jacket
 Citizen2                       | not available yet
 Citizen3                       | not available yet
