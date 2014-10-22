@@ -16,6 +16,8 @@ cfgVehicles                              |
 -----------                              |
 GLT_FlagCarrier                          |
 GLT_FlagCarrier_Altis_Bandit             |
+GLT_FlagCarrier_ChDkz                    |
+GLT_FlagCarrier_CDF                      |
 GLT_FlagCarrier_NDK                      |
 GLT_FlagCarrier_VID                      |
 GLT_Sign_FOS_Bismarck                    |
