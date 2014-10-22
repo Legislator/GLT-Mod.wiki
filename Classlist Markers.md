@@ -1,5 +1,5 @@
-cfgMarker        |
----------        |
+cfgMarkers       |
+----------       |
 flag_Iran        |
 flag_IranArmy    |
 GLT_flag         |
