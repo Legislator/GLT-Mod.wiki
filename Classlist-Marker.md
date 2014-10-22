@@ -1,0 +1,11 @@
+cfgMarker        |
+---------        |
+flag_Iran        |
+flag_IranArmy    |
+GLT_flag         |
+GLT_flag_Altis_Bandits |
+GLT_flag_CDF     |
+GLT_flag_Chdkz   |
+GLT_flag_NDK     |
+GLT_flag_VID     |
+GLT_Marker_Ion   |
