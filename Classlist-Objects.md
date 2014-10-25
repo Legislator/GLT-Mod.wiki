@@ -113,6 +113,9 @@ GLT_CamoNet_INDP_open_F_Stable           |
 GLT_CamoNet_OPFOR_big_F_Stable           |
 GLT_CamoNet_OPFOR_F_Stable               |
 GLT_CamoNet_OPFOR_open_F_Stable          |
+GLT_CDF_Box_Ammo                         |
+GLT_CDF_Box_Special                      |
+GLT_CDF_Box_Wps                          |
 GLT_ChDkz_Box_Ammo                       |
 GLT_ChDkz_Box_Special                    |
 GLT_ChDkz_Box_Wps                        |
