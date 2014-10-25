@@ -14,6 +14,7 @@ CDF_Commander                  | GLT_Uniform_Officer_CDF + GLT_Military_Cap_CDF
 CDF_Soldier_Officer            | GLT_Uniform_Officer_CDF
 CDF_Soldier                    | GLT_Uniform_Soldier_CDF + GLT_Helmet_CDF
 CDF_Soldier_Crew               | GLT_Uniform_Crew_CDF + GLT_Helmet_Crew_CDF
+CDF_Soldier_Light              | GLT_Uniform_Light_CDF
 CDF_Soldier_Militia            | GLT_Uniform_Militia_CDF + GLT_Military_Cap_CDF
 Citizen1                       | GLT_Clothes_Leather_Jacket
 Citizen2                       | not available yet
