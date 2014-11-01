@@ -19,9 +19,9 @@ CDF_Soldier_Light              | GLT_Uniform_Light_CDF
 CDF_Soldier_Militia            | GLT_Uniform_Militia_CDF + GLT_Military_Cap_CDF
 CDF_Soldier_Pilot              | GLT_Uniform_Pilot_CDF + GLT_Helmet_Pilot_CDF
 Citizen1                       | GLT_Clothes_Leather_Jacket
-Citizen2                       | not available yet
-Citizen3                       | not available yet
-Citizen4                       | not available yet
+Citizen2                       | GLT_Clothes_Leather_Jacket2
+Citizen3                       | GLT_Clothes_Leather_Jacket3
+Citizen4                       | GLT_Clothes_Leather_Jacket4
 Doctor                         | GLT_Clothes_Doctor1
 Functionary1                   | GLT_Clothes_Suit1
 Functionary2                   | GLT_Clothes_Suit2
