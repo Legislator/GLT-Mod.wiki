@@ -186,6 +186,7 @@ GLT_Policeman_Altis_Medic           |
 GLT_Policeman_Altis_Officer         |
 GLT_Policeman_Altis_Sniper          |
 GLT_Policeman2_Altis                |
+GLT_Policeman_Chernarus             |
 
 Civilian Survivors
 ------------------
