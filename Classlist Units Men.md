@@ -57,6 +57,10 @@ GLT_Civilian_Jogger5      |
 GLT_Civilian_Jogger6      |
 GLT_Civilian_Pilot        |
 GLT_Civilian_Priest       |
+GLT_Civilian_Profiteer1   |
+GLT_Civilian_Profiteer2   |
+GLT_Civilian_Profiteer3   |
+GLT_Civilian_Profiteer4   |
 GLT_Civilian_Rocker1      |
 GLT_Civilian_Rocker2      |
 GLT_Civilian_Rocker3      |
