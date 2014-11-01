@@ -63,6 +63,7 @@ GLT_Hat_MiddleEast_Small1                | GLT_Item_Hat_MiddleEast_Small1_Obj
 GLT_Hat_MiddleEast_Small2                | GLT_Item_Hat_MiddleEast_Small2_Obj
 GLT_Hat_MiddleEast_Small3                | GLT_Item_Hat_MiddleEast_Small3_Obj
 GLT_Hat_Police                           | GLT_Item_Hat_Police_Obj
+GLT_Hat_Police_Chernarus                 | GLT_Item_Hat_Police_Chernarus_Obj
 GLT_Helmet_CSAT                          | GLT_Item_Helmet_CSAT_Obj
 GLT_Helmet_TKA                           | GLT_Item_Helmet_TKA_Obj
 GLT_Helmet_Pilot_Imperial                | GLT_Item_Helmet_Pilot_Imperial_Obj
