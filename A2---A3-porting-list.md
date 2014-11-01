@@ -18,7 +18,7 @@ CDF_Soldier_Crew               | GLT_Uniform_Crew_CDF + GLT_Helmet_Crew_CDF
 CDF_Soldier_Light              | GLT_Uniform_Light_CDF
 CDF_Soldier_Militia            | GLT_Uniform_Militia_CDF + GLT_Military_Cap_CDF
 CDF_Soldier_Pilot              | GLT_Uniform_Pilot_CDF + GLT_Helmet_Pilot_CDF
-Citizen1                       | GLT_Clothes_Leather_Jacket
+Citizen1                       | GLT_Clothes_Leather_Jacket1
 Citizen2                       | GLT_Clothes_Leather_Jacket2
 Citizen3                       | GLT_Clothes_Leather_Jacket3
 Citizen4                       | GLT_Clothes_Leather_Jacket4
