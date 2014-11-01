@@ -55,7 +55,7 @@ RU_Rocker1                     | GLT_Clothes_Rocker1
 RU_Rocker2                     | GLT_Clothes_Rocker2
 RU_Rocker3                     | GLT_Clothes_Rocker3
 RU_Rocker4                     | GLT_Clothes_Rocker4
-SchoolTeacher                  | not available yet
+SchoolTeacher                  | GLT_Clothes_Doctor2
 TK_Soldier_AR_EP1              | GLT_Helmet_TKA
 
 **All Takistani civilians have been splitted into those clothing parts:**
