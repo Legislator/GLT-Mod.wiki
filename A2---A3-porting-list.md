@@ -47,10 +47,10 @@ Ins_Worker3                    | GLT_Clothes_Worker3
 Ins_Worker4                    | GLT_Clothes_Worker4 
 Policeman                      | not available yet
 Priest                         | GLT_Clothes_Priest
-Profiteer1                     | not available yet
-Profiteer2                     | not available yet
-Profiteer3                     | not available yet
-Profiteer4                     | not available yet
+Profiteer1                     | GLT_Clothes_Profiteer1
+Profiteer2                     | GLT_Clothes_Profiteer2
+Profiteer3                     | GLT_Clothes_Profiteer3
+Profiteer4                     | GLT_Clothes_Profiteer4
 RU_Policeman                   | GLT_Clothes_Policeman_Chernarus + GLT_Hat_Police_Chernarus
 RU_Rocker1                     | GLT_Clothes_Rocker1
 RU_Rocker2                     | GLT_Clothes_Rocker2
