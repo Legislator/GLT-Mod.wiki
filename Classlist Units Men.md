@@ -58,6 +58,8 @@ GLT_Civilian_Jogger3      |
 GLT_Civilian_Jogger4      |
 GLT_Civilian_Jogger5      |
 GLT_Civilian_Jogger6      |
+GLT_Civilian_Journalist1  |
+GLT_Civilian_Journalist2  |
 GLT_Civilian_Pilot        |
 GLT_Civilian_Priest       |
 GLT_Civilian_Profiteer1   |
