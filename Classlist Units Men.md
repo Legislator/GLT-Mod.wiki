@@ -45,6 +45,9 @@ Path to File: \glt_units_men_civil\
 cfgVehicles               |                 
 -----------               |
 GLT_Civilian_Euro1        |
+GLT_Civilian_Euro2        |
+GLT_Civilian_Euro3        |
+GLT_Civilian_Euro4        |
 GLT_Civilian_Farmer1      |
 GLT_Civilian_Farmer2      |
 GLT_Civilian_Farmer3      |
