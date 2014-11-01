@@ -51,6 +51,7 @@ Profiteer1                     | not available yet
 Profiteer2                     | not available yet
 Profiteer3                     | not available yet
 Profiteer4                     | not available yet
+RU_Policeman                   | GLT_Clothes_Policeman_Chernarus + GLT_Hat_Police_Chernarus
 RU_Rocker1                     | GLT_Clothes_Rocker1
 RU_Rocker2                     | GLT_Clothes_Rocker2
 RU_Rocker3                     | GLT_Clothes_Rocker3
