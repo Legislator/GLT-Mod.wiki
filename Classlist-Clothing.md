@@ -41,6 +41,10 @@ GLT_Clothes_Pilot                        | -
 GLT_Clothes_Policeman_Altis              | -
 GLT_Clothes_Policeman_Chernarus          | -
 GLT_Clothes_Priest                       | -
+GLT_Clothes_Profiteer1                   | -
+GLT_Clothes_Profiteer2                   | -
+GLT_Clothes_Profiteer3                   | -
+GLT_Clothes_Profiteer4                   | -
 GLT_Clothes_Rocker1                      | -
 GLT_Clothes_Rocker2                      | -
 GLT_Clothes_Rocker3                      | -
