@@ -36,6 +36,8 @@ GLT_Clothes_Jogging3                     | -
 GLT_Clothes_Jogging4                     | -
 GLT_Clothes_Jogging5                     | -
 GLT_Clothes_Jogging6                     | -
+GLT_Clothes_Journalist1                  | -
+GLT_Clothes_Journalist2                  | -
 GLT_Clothes_Leather_Jacket1              | -
 GLT_Clothes_Leather_Jacket2              | -
 GLT_Clothes_Leather_Jacket3              | -
