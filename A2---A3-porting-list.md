@@ -22,6 +22,8 @@ Citizen1                       | GLT_Clothes_Leather_Jacket1
 Citizen2                       | GLT_Clothes_Leather_Jacket2
 Citizen3                       | GLT_Clothes_Leather_Jacket3
 Citizen4                       | GLT_Clothes_Leather_Jacket4
+CIV_EuroMan01_EP1              | GLT_Clothes_Journalist1
+CIV_EuroMan02_EP1              | GLT_Clothes_Journalist2
 Doctor                         | GLT_Clothes_Doctor1
 Functionary1                   | GLT_Clothes_Suit1
 Functionary2                   | GLT_Clothes_Suit2
