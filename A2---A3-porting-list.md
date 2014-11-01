@@ -45,7 +45,6 @@ Ins_Worker1                    | GLT_Clothes_Worker1
 Ins_Worker2                    | GLT_Clothes_Worker2 
 Ins_Worker3                    | GLT_Clothes_Worker3 
 Ins_Worker4                    | GLT_Clothes_Worker4 
-Policeman                      | not available yet
 Priest                         | GLT_Clothes_Priest
 Profiteer1                     | GLT_Clothes_Profiteer1
 Profiteer2                     | GLT_Clothes_Profiteer2
