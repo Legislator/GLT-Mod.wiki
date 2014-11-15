@@ -34,6 +34,7 @@ Ins_Lopotev                    | GLT_Clothes_Jogging1
 Ins_Soldier_1                  | GLT_Uniform_ChDkz1
 Ins_Soldier_2                  | GLT_Uniform_ChDkz3
 Ins_Soldier_AT                 | GLT_Uniform_ChDkz4
+Ins_Soldier_Crew               | GLT_Crew_ChDkz
 Ins_Soldier_Pilot              | GLT_Clothes_Pilot
 Ins_Villager1                  | GLT_Clothes_Farmer1 + GLT_Hat_Farmer1
 Ins_Villager2                  | GLT_Clothes_Farmer2 + GLT_Hat_Farmer2
