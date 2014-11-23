@@ -1,5 +1,8 @@
 Side   | Faction           | main group    | group  
 ----   | -------           | ----------    | -----
+East   | CIV_F             | Infantry      | GLT_Bandit_InfTeam
+East   | CIV_F             | Infantry      | GLT_Bandit_InfTeam_AA
+East   | CIV_F             | Infantry      | GLT_Bandit_InfTeam_AT
 East   | NDK               | Infantry      | GLT_NDK_InfSentry
 East   | NDK               | Infantry      | GLT_NDK_SniperTeam
 East   | NDK               | Infantry      | GLT_NDK_InfSquad
