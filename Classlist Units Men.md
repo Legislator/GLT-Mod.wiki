@@ -35,6 +35,10 @@ GLT_Bandit_04             |
 GLT_Bandit_05             |
 GLT_Bandit_06             |
 GLT_Bandit_07             |
+GLT_Bandit_08             |
+GLT_Bandit_09             |
+GLT_Bandit_10             |
+GLT_Bandit_11             |
 GLT_Warlord               |
 GLT_Judas_the_Priest      |
 
