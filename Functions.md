@@ -3,7 +3,7 @@
 
 GLT_fnc_Camp
 ------------
-<code>[<group>, <radius>, <string>] call GLT_fnc_Camp;</code>
+<code>["group", "radius", "string"] call GLT_fnc_Camp;</code>
 
 Parameter 1: group that should be worked with (must be predefined in the editor)
 Parameter 2: patrol radius of the group
