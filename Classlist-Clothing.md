@@ -3,7 +3,6 @@
 3.  [Clothes Civil Medic] (#clothes-civil-medic)
 4.  [Clothes Middle East] (#clothes-middle-east)
 5.  [Clothes Survivors] (#clothes-survivors)
-6.  [Uniforms ChDkz] (#uniforms-chdkz)
 
 Clothes Bandits
 ---------------
@@ -128,11 +127,3 @@ GLT_Clothes_Survivor05                   | -
 GLT_Clothes_Survivor06                   | -
 GLT_Clothes_Survivor07                   | -
 GLT_Clothes_Survivor08                   | -
-
-Uniforms ChDkz
---------------
-Path to File: \glt_items_uniforms_chdkz\
-
-cfgWeapons                               | cfgVehicles  
-----------                               | -----------
-GLT_Uniform_ChDkz1                       | -
