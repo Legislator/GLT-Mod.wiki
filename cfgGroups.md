@@ -1,5 +1,9 @@
 Side   | Faction           | main group    | group  
 ----   | -------           | ----------    | -----
+West   | GLT               | Air           | GLT_A10X2_Squad
+
+Side   | Faction           | main group    | group  
+----   | -------           | ----------    | -----
 East   | CIV_F             | Infantry      | GLT_Bandit_InfTeam
 East   | CIV_F             | Infantry      | GLT_Bandit_InfTeam_AA
 East   | CIV_F             | Infantry      | GLT_Bandit_InfTeam_AT
