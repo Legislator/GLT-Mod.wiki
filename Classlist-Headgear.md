@@ -1,19 +1,9 @@
-1.  [Headgear ChDkz] (#headgear-chdkz)
-2.  [Headgear Civil] (#headgear-civil)
-3.  [Headgear CSAT] (#headgear-csat)
-4.  [Headgear GLT] (#headgear-glt)
-5.  [Headgear Nea Dimokratia] (#headgear-ndk)
-6.  [Headgear Private Military Company] (#headgear-pmc)
-7.  [Headgear Victoria Divina] (#headgear-vid)
-
-
-Headgear ChDkz
---------------
-Path to File: \glt_items_headgear_chdkz\
-
-cfgWeapons                               | cfgVehicles                             
-----------                               | -----------
-GLT_Beret_Black_ChDkz                    | GLT_Item_Beret_Black_ChDkz_Obj
+1.  [Headgear Civil] (#headgear-civil)
+2.  [Headgear CSAT] (#headgear-csat)
+3.  [Headgear GLT] (#headgear-glt)
+4.  [Headgear Nea Dimokratia] (#headgear-ndk)
+5.  [Headgear Private Military Company] (#headgear-pmc)
+6.  [Headgear Victoria Divina] (#headgear-vid)
 
 Headgear Civil
 --------------
