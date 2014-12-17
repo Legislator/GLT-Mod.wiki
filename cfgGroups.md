@@ -2,6 +2,8 @@ Side   | Faction           | main group    | group
 ----   | -------           | ----------    | -----
 West   | BLU_F             | Air           | GLT_Comanche_Squad_USA
 West   | GLT               | Air           | GLT_A10X2_Squad
+West   | GLT               | Mechanized    | GLT_MechInfSquad
+West   | GLT_T             | Mechanized    | GLT_MechInfSquad_T
 
 Side   | Faction           | main group    | group  
 ----   | -------           | ----------    | -----
