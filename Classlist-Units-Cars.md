@@ -156,4 +156,3 @@ GLT_Kamaz_Open_VID        |
 GLT_Kamaz_VID             |
 GLT_Offroad_VID           |
 GLT_Offroad_VID_Armed     |
-GLT_Oshkosh_JLTV_Medic_USA |
