@@ -111,8 +111,12 @@ Structures
 
 Arma 2 Classname               | Arma 3 / GLT Mod Classname
 ----------------               | --------------------------
-Land_A_GeneralStore_01         | not available yet
-Land_A_GeneralStore_01a        | not available yet
+Land_Misc_deerstand            | GLT_Deerstand
+-                              | GLT_Well1
+-                              | GLT_Well2
+-                              | GLT_Stand_Meat
+-                              | GLT_Stand_Small
+-                              | GLT_Stand_Water
 
 
 Weapons
