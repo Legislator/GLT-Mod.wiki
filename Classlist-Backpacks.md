@@ -2,10 +2,11 @@
 2.  [Backpacks GLT Flecktarn] (#backpacks-glt-flecktarn)
 3.  [Backpacks GLT Tropentarn] (#backpacks-glt-tropentarn)
 4.  [Backpacks GLT KSK] (#backpacks-glt-ksk)
-5.  [Backpacks Middle East] (#backpacks-middle-east)
-6.  [Backpacks GLT Nea Dimokratia] (#backpacks-ndk)
-7.  [Backpacks GLT Private Military Company] (#backpacks-pmc)
-8.  [Backpacks GLT USA] (#backpacks-usa)
+5.  [Backpacks GLT KSK Flecktarn] (#backpacks-glt-ksk-flecktarn)
+6.  [Backpacks Middle East] (#backpacks-middle-east)
+7.  [Backpacks GLT Nea Dimokratia] (#backpacks-ndk)
+8.  [Backpacks GLT Private Military Company] (#backpacks-pmc)
+9.  [Backpacks GLT USA] (#backpacks-usa)
 
 Backpacks Civil
 ---------------
@@ -123,6 +124,21 @@ GLT_Bergen_KSK_Engineer                  |
 GLT_Bergen_KSK_Exp                       |
 GLT_Bergen_KSK_Medic                     |
 GLT_Bergen_KSK_Sniper                    |
+
+Backpacks GLT KSK Flecktarn
+---------------------------
+Path to File: \glt_items_backpacks_glt_ksk\
+
+cfgVehicles                              |
+-----------                              |
+GLT_Backpack_Parachute_KSK_Flecktarn               |
+GLT_Bergen_KSK_Flecktarn                           |
+GLT_Bergen_KSK_AA_Flecktarn                        |
+GLT_Bergen_KSK_AT_Flecktarn                        |
+GLT_Bergen_KSK_Engineer_Flecktarn                  |
+GLT_Bergen_KSK_Exp_Flecktarn                       |
+GLT_Bergen_KSK_Medic_Flecktarn                     |
+GLT_Bergen_KSK_Sniper_Flecktarn                    |
 
 Backpacks Middle East
 ---------------------
