@@ -2,6 +2,10 @@ Side   | Faction           | main group    | group
 ----   | -------           | ----------    | -----
 West   | BLU_F             | Air           | GLT_Comanche_Squad_USA
 West   | GLT               | Air           | GLT_A10X2_Squad
+West   | GLT               | Infantry      | GLT_Team_KSK
+West   | GLT               | Infantry      | GLT_Team_KSK_Flecktarn
+West   | GLT               | Infantry      | GLT_Team_KSK_Weapons
+West   | GLT               | Infantry      | GLT_Team_KSK_Weapons_Flecktarn
 West   | GLT               | Mechanized    | GLT_MechInfSquad
 West   | GLT_T             | Mechanized    | GLT_MechInfSquad_T
 West   | GLT               | Motorized     | GLT_MotInf_AA
