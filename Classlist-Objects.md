@@ -38,6 +38,7 @@ GLT_Tent_Round_Pink                      |
 GLT_Tent_Round_Red                       |
 GLT_Tent_Round_Tropentarn                |
 GLT_Tent_Round_Yellow                    |
+GLT_Tent_Round_Winter                    |
 
 Objects Dead
 ------------
@@ -113,6 +114,12 @@ GLT_CamoNet_INDP_open_F_Stable           |
 GLT_CamoNet_OPFOR_big_F_Stable           |
 GLT_CamoNet_OPFOR_F_Stable               |
 GLT_CamoNet_OPFOR_open_F_Stable          |
+GLT_CamoNet_Big_Winter                   |
+GLT_CamoNet_Big_Winter_Stable            |
+GLT_CamoNet_Winter                       |
+GLT_CamoNet_Winter_Open                  |
+GLT_CamoNet_Winter_Open_Stable           |
+GLT_CamoNet_Winter_Stable                |
 GLT_CDF_Box_Ammo                         |
 GLT_CDF_Box_Special                      |
 GLT_CDF_Box_Wps                          |
@@ -141,6 +148,7 @@ GLT_Tent                                 |
 GLT_Tent_A_Flecktarn                     |
 GLT_Tent_A_Guerilla                      |
 GLT_Tent_A_Tropentarn                    |
+GLT_Tent_A_Winter                        |
 GLT_Tent_Mash                            |
 GLT_Wooden_Ramp                          |
 
