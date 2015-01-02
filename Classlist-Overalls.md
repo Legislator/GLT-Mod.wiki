@@ -30,3 +30,4 @@ Path to File: \glt_items_overalls_glt\
 cfgWeapons                               | cfgVehicles                             
 ----------                               | -----------
 GLT_Overall_Helipilot                    | -
+GLT_Overall_Helipilot_Tan                | -
