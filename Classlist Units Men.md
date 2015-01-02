@@ -6,8 +6,10 @@
 6.  [Civilian Police] (#civilian-police)
 7.  [Civilian Survivors] (#civilian-survivors)
 8.  [Middle East Armed] (#middle-east-armed)
-9.  [Soldiers Ion Inc] (#soldiers-ion)
-10.  [Soldiers Nea Dimokratia] (#soldiers-ndk)
+9.  [Soldiers GLT Flecktarn] (#soldiers-glt-flecktarn)
+10. [Soldiers GLT Tropentarn] (#sodliers-glt-tropentarn)
+11.  [Soldiers Ion Inc] (#soldiers-ion)
+12.  [Soldiers Nea Dimokratia] (#soldiers-ndk)
 
 Civilian Ambulance
 ------------------
@@ -240,6 +242,60 @@ GLT_Middle_East_Rifleman5           |
 GLT_Middle_East_Rifleman6           |
 GLT_Middle_East_Sniper              |
 GLT_Middle_East_Teamleader          |
+
+Soldiers GLT Flecktarn
+----------------------
+Path to File: \glt_units_men_glt_flecktarn\
+
+cfgVehicles               |                 
+-----------               |
+GLT_Ammobearer |
+GLT_Assist_AAA |
+GLT_Assist_AAT |
+GLT_Assist_Autorifleman |
+GLT_Autorifleman |
+GLT_Crew |
+GLT_Diver |
+GLT_Diver_Exp |
+GLT_Diver_Medic |
+GLT_Diver_Teamleader |
+GLT_Engineer |
+GLT_Grenadier |
+GLT_Helicrew |
+GLT_Helipilot |
+GLT_Marksman |
+GLT_Medic |
+GLT_Officer |
+GLT_Paratrooper_Autorifleman |
+GLT_Paratrooper_Engineer |
+GLT_Paratrooper_Grenadier |
+GLT_Paratrooper_Marksman |
+GLT_Paratrooper_Medic |
+GLT_Paratrooper_Rifleman |
+GLT_Paratrooper_Rifleman_AA |
+GLT_Paratrooper_Rifleman_AT |
+GLT_Paratrooper_Rifleman_Exp |
+GLT_Paratrooper_Rifleman_LAT |
+GLT_Paratrooper_Sniper |
+GLT_Paratrooper_Spotter |
+GLT_Paratrooper_Squadleader |
+GLT_Paratrooper_Teamleader |
+GLT_Pilot |
+GLT_Rifleman |
+GLT_Rifleman2 |
+GLT_Rifleman3 |
+GLT_Rifleman_AA |
+GLT_Rifleman_AT |
+GLT_Rifleman_Exp |
+GLT_Rifleman_LAT |
+GLT_Rifleman_LAT2 |
+GLT_Rifleman_Lite |
+GLT_Rifleman_Lite2 |
+GLT_Sniper |
+GLT_Spotter |
+GLT_Squadleader |
+GLT_Teamleader |
+GLT_UAV_Operator |
 
 Soldiers Ion Inc
 ----------------
