@@ -297,6 +297,54 @@ GLT_Squadleader |
 GLT_Teamleader |
 GLT_UAV_Operator |
 
+Soldiers GLT Tropentarn
+-----------------------
+Path to File: \glt_units_men_glt_tropentarn\
+
+cfgVehicles               |                 
+-----------               |
+GLT_Ammobearer_Tropentarn |
+GLT_Assist_AAA_Tropentarn |
+GLT_Assist_AAT_Tropentarn |
+GLT_Assist_Autorifleman_Tropentarn |
+GLT_Autorifleman_Tropentarn |
+GLT_Crew_Tropentarn |
+GLT_Engineer_Tropentarn |
+GLT_Grenadier_Tropentarn |
+GLT_Helicrew_Tropentarn |
+GLT_Helipilot_Tropentarn |
+GLT_Marksman_Tropentarn |
+GLT_Medic_Tropentarn |
+GLT_Officer_Tropentarn |
+GLT_Paratrooper_Autorifleman_Tropentarn |
+GLT_Paratrooper_Engineer_Tropentarn |
+GLT_Paratrooper_Grenadier_Tropentarn |
+GLT_Paratrooper_Marksman_Tropentarn |
+GLT_Paratrooper_Medic_Tropentarn |
+GLT_Paratrooper_Rifleman_AA_Tropentarn |
+GLT_Paratrooper_Rifleman_AT_Tropentarn |
+GLT_Paratrooper_Rifleman_Exp_Tropentarn |
+GLT_Paratrooper_Rifleman_LAT_Tropentarn |
+GLT_Paratrooper_Rifleman_Tropentarn |
+GLT_Paratrooper_Sniper_Tropentarn |
+GLT_Paratrooper_Spotter_Tropentarn |
+GLT_Paratrooper_Squadleader_Tropentarn |
+GLT_Paratrooper_Teamleader_Tropentarn |
+GLT_Pilot_Tropentarn |
+GLT_Rifleman_Tropentarn |
+GLT_Rifleman2_Tropentarn |
+GLT_Rifleman_AA_Tropentarn |
+GLT_Rifleman_AT_Tropentarn |
+GLT_Rifleman_Exp_Tropentarn|
+GLT_Rifleman_LAT_Tropentarn |
+GLT_Rifleman_LAT2_Tropentarn |
+GLT_Rifleman_Lite_Tropentarn |
+GLT_Sniper_Tropentarn |
+GLT_Spotter_Tropentarn |
+GLT_Squadleader_Tropentarn |
+GLT_Teamleader_Tropentarn |
+GLT_UAV_Operator_Tropentarn |
+
 Soldiers Ion Inc
 ----------------
 Path to File: \glt_units_men_pmc\
