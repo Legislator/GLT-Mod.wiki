@@ -10,6 +10,7 @@
 10. [Soldiers GLT Tropentarn] (#sodliers-glt-tropentarn)
 11.  [Soldiers Ion Inc] (#soldiers-ion)
 12.  [Soldiers Nea Dimokratia] (#soldiers-ndk)
+13.  [Soldiers USA] (#soldiers-usa)
 
 Civilian Ambulance
 ------------------
@@ -201,6 +202,7 @@ GLT_Policeman_Altis_Medic           |
 GLT_Policeman_Altis_Officer         |
 GLT_Policeman_Altis_Sniper          |
 GLT_Policeman2_Altis                |
+GLT_Policeman3_Altis                |
 GLT_Policeman_Chernarus             |
 
 Civilian Survivors
@@ -261,6 +263,7 @@ GLT_Diver_Medic |
 GLT_Diver_Teamleader |
 GLT_Engineer |
 GLT_Grenadier |
+GLT_Heavy_Grenadier |
 GLT_Helicrew |
 GLT_Helipilot |
 GLT_Marksman |
@@ -311,6 +314,7 @@ GLT_Autorifleman_Tropentarn |
 GLT_Crew_Tropentarn |
 GLT_Engineer_Tropentarn |
 GLT_Grenadier_Tropentarn |
+GLT_Heavy_Grenadier_Tropentarn |
 GLT_Helicrew_Tropentarn |
 GLT_Helipilot_Tropentarn |
 GLT_Marksman_Tropentarn |
@@ -355,6 +359,7 @@ GLT_PMC_AT                          |
 GLT_PMC_Autorifleman                |
 GLT_PMC_Bodyguard                   |
 GLT_PMC_Bodyguard2                  |
+GLT_PMC_Bodyguard3                  |
 GLT_PMC_Engineer                    |
 GLT_PMC_Explosive_Specialist        |
 GLT_PMC_Grenadier                   |
@@ -391,3 +396,16 @@ GLT_Sniper_NDK                      |
 GLT_Spotter_NDK                     |
 GLT_Squadleader_NDK                 |
 GLT_Teamleader_NDK                  |
+
+Soldiers USA
+------------
+Path to File: \glt_units_men_usa\
+
+cfgVehicles                         |                 
+-----------                         |
+GLT_Diver_Medic_USA |
+GLT_Ghillie1_USA |
+GLT_Ghillie2_USA |
+GLT_Ghillie3_USA |
+GLT_Heavy_Grenadier_USA |
+GLT_Officer_USA |
