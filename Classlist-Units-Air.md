@@ -33,6 +33,7 @@ GLT_Merlin_CIV_Medic      |
 GLT_MH9_CIV_Black         |
 GLT_MH9_CIV_Blue          |
 GLT_MH9_CIV_Red           |
+GLT_Mini_UAV_CIV          |
 
 
 Air Units GLT
