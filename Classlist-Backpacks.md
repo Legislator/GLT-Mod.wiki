@@ -19,6 +19,7 @@ GLT_Backpack_Cars_Damaged       |
 GLT_Backpack_Dora               |
 GLT_Backpack_Dora_Damaged       |
 GLT_Backpack_Dora_Empty         |
+GLT_Backpack_UAV_CIV            |
 GLT_Bergen_Blue                 |
 GLT_Bergen_Blue_Damaged         |
 GLT_Bergen_Green                |
