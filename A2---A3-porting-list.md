@@ -79,6 +79,8 @@ Barrel4                        | GLT_Barrel_Black
 Barrel5                        | GLT_Barrel_Green
 Body                           | GLT_Body_Dead
 Camp                           | GLT_Tent
+CampEast                       | GLT_Tent_Big
+CampEast_EP1                   | GLT_Tent_Big_Desert
 FlagCarrierINS                 | GLT_FlagCarrier_ChDkz
 Fort_Barricade                 | GLT_Barricade
 Fort_Crate_wood                | GLT_Crate_Wood
@@ -88,6 +90,10 @@ Hanged                         | GLT_Hanged
 Hanged_MD                      | GLT_Hanged_Doctor
 Land_A_tent                    | GLT_Tent_A_Guerilla
 Land_Antenna                   | GLT_Antenna
+Land_fort_artillery_nest       | GLT_Artillery_Nest
+Land_fort_artillery_nest_EP1   | GLT_Artillery_Nest_Desert
+Land_fort_rampart              | GLT_Rampart
+Land_fort_rampart_EP1          | GLT_Rampart_Desert
 Land_GuardShed                 | GLT_GuardShed
 Land_Ind_TankSmall2            | GLT_Ind_TankSmall
 Land_Ind_TankSmall_ruins       | GLT_Ind_TankSmall_Ruins
