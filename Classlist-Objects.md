@@ -141,6 +141,8 @@ GLT_Power_Generator                      |
 GLT_Power_Generator_ChDkz                |
 GLT_Power_Generator_Desert               |
 GLT_Power_Generator_Ruins                |
+GLT_Rampart                              |
+GLT_Rampart_Desert                       |
 GLT_Steerable_Parachute_Flecktarn        |
 GLT_Steerable_Parachute_KSK              |
 GLT_Steerable_Parachute_Tropentarn       |
