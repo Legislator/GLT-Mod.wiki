@@ -95,6 +95,8 @@ Path to Config: \glt_objects_military\
 
 cfgVehicles                              |
 -----------                              |
+GLT_Artillery_Nest                       |
+GLT_Artillery_Nest_Desert                |
 GLT_Barricade                            |
 GLT_Box_Ammo                             |
 GLT_Box_AmmoOrd                          |
@@ -151,6 +153,8 @@ GLT_Tent_A_Flecktarn                     |
 GLT_Tent_A_Guerilla                      |
 GLT_Tent_A_Tropentarn                    |
 GLT_Tent_A_Winter                        |
+GLT_Tent_Big                             |
+GLT_Tent_Big_Desert                      |
 GLT_Tent_Mash                            |
 GLT_Wooden_Ramp                          |
 
