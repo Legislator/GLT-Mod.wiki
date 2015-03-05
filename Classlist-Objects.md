@@ -6,7 +6,8 @@ Index
 4.  [Objects Electronic](#objects-electronic)
 5.  [Objects Industrial](#objects-industrial)
 6.  [Objects Military](#objects-military)
-7.  [Objects Wrecks](#objects-wrecks)
+7.  [Objects Posters](#objects-posters)
+8.  [Objects Wrecks](#objects-wrecks)
 
 Objects Main
 ------------
@@ -157,6 +158,23 @@ GLT_Tent_Big                             |
 GLT_Tent_Big_Desert                      |
 GLT_Tent_Mash                            |
 GLT_Wooden_Ramp                          |
+
+Objects Posters
+---------------
+Path to Config: \glt_objects_posters\
+
+cfgVehicles                              |
+-----------                              |
+GLT_Graffiti_01 |
+GLT_Graffiti_02 |
+GLT_Graffiti_03 |
+GLT_Graffiti_04 |
+GLT_Graffiti_05 |
+GLT_Graffiti_06 |
+GLT_Poster_01 |
+GLT_Poster_02 |
+GLT_Poster_03 |
+GLT_Poster_04 |
 
 Objects Wrecks
 --------------
