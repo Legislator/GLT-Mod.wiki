@@ -65,9 +65,6 @@ GLT_Item_Camping_Light_Damaged     | GLT_Item_Camping_Light_Damaged_Obj
 GLT_Item_Extension_Cord            | GLT_Item_Extension_Cord_Obj
 GLT_Item_Flood_Light               | GLT_Item_Flood_Light_Obj
 GLT_Item_FM_Radio                  | GLT_Item_FM_Radio_Obj
-GLT_Item_Extension_Cord            | GLT_Item_Extension_Cord_Obj
-GLT_Item_Flood_Light               | GLT_Item_Flood_Light_Obj
-GLT_Item_FM_Radio                  | GLT_Item_FM_Radio_Obj
 GLT_Item_Handy_Cam                 | GLT_Item_Handy_Cam_Obj
 GLT_Item_Laptop_Unfolded           | GLT_Item_Laptop_Unfolded_Obj
 GLT_Item_Mobile_Phone_Old          | GLT_Item_Mobile_Phone_Old_Obj
