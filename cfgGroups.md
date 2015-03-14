@@ -55,6 +55,13 @@ Side   | Faction           | main group    | group
 East   | CIV_F             | Infantry      | GLT_Bandit_InfTeam
 East   | CIV_F             | Infantry      | GLT_Bandit_InfTeam_AA
 East   | CIV_F             | Infantry      | GLT_Bandit_InfTeam_AT
+East   | MEA               | Infantry      | GLT_MEA_InfSentry
+East   | MEA               | Infantry      | GLT_MEA_InfSquad
+East   | MEA               | Infantry      | GLT_MEA_InfSquad_Weapons
+East   | MEA               | Infantry      | GLT_MEA_InfTeam
+East   | MEA               | Infantry      | GLT_MEA_InfTeam_AA
+East   | MEA               | Infantry      | GLT_MEA_InfTeam_AT
+East   | MEA               | Infantry      | GLT_MEA_SniperTeam
 East   | NDK               | Infantry      | GLT_NDK_InfSentry
 East   | NDK               | Infantry      | GLT_NDK_SniperTeam
 East   | NDK               | Infantry      | GLT_NDK_InfSquad
