@@ -279,7 +279,7 @@ CfgWeapons                          | cfgVehicles
 GLT_Item_Axe                        | GLT_Item_Axe_Obj
 GLT_Item_Axe_Fire                   | GLT_Item_Axe_Fire_Obj
 GLT_Item_Butane_Canister            | GLT_Item_Butane_Canister_Obj
-GLT_Item_Butane_Canister_Torch      | GLT_Item_Butane_Canister_Torch_Obj
+GLT_Item_Butane_Torch               | GLT_Item_Butane_Torch_Obj
 GLT_Item_Can_Opener                 | GLT_Item_Can_Opener_Obj
 GLT_Item_Drill_Aku                  | GLT_Item_Drill_Aku_Obj
 GLT_Item_Ducttape                   | GLT_Item_Ducttape_Obj
