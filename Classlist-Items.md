@@ -248,7 +248,7 @@ Path to Config: \glt_items\glt_items_money\
 
 CfgWeapons                          | cfgVehicles
 ----------                          | -----------
-GLT_Item_MoneyStack                 | GLT_Item_MoneyStack_Obj
+GLT_Item_Money_Stack                | GLT_Item_MoneyStack_Obj
 
 Items Office
 ------------
@@ -260,8 +260,8 @@ GLT_Item_File1                      | GLT_Item_File1_Obj
 GLT_Item_File2                      | GLT_Item_File2_Obj
 GLT_Item_File_Photos                | GLT_Item_File_Photos_Obj
 GLT_Item_Map_Photos                 | GLT_Item_Map_Obj
-GLT_Item_Map_Unfolded_Photos        | GLT_Item_Map_Unfolded_Obj
-GLT_Item_Notepad_Photos             | GLT_Item_Notepad_Obj
+GLT_Item_Map_Unfolded               | GLT_Item_Map_Unfolded_Obj
+GLT_Item_Notepad                    | GLT_Item_Notepad_Obj
 GLT_Item_Pen_and_Pencils            | GLT_Item_Pen_and_Pencils_Obj
 GLT_Item_Pen_Black                  | GLT_Item_Pen_Black_Obj
 GLT_Item_Pen_Red                    | GLT_Item_Pen_Red_Obj
