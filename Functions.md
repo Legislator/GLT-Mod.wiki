@@ -1,5 +1,6 @@
 1.  [GLT_fnc_Camp] (#fnc-camp)
 2.  [GLT_fnc_Crate] (#fnc-crate)
+3.  [GLT_fnc_Weapon] (#fnc-weapon)
 
 GLT_fnc_Camp
 ------------
@@ -50,3 +51,10 @@ Possible strings are
 * usa_weapons
 * vid_launchers
 * vid_weapons
+
+GLT_fnc_Weapon
+--------------
+
+<code>nul = [objectname, this, "classname", amount, height, direction] spawn GLT_fnc_Weapon;</code>
+
+[weapon1, this, "launch_RPG32_F", 1, 0, 75] call GLT_fnc_Weap;
