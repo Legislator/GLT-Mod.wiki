@@ -57,4 +57,4 @@ GLT_fnc_Weapon
 
 <code>nul = [objectname, this, "classname", amount, height, direction] spawn GLT_fnc_Weapon;</code>
 
-[weapon1, this, "launch_RPG32_F", 1, 0, 75] call GLT_fnc_Weap;
+[weapon1, this, "launch_RPG32_F", 1, 0, 75] call GLT_fnc_Weapon;
