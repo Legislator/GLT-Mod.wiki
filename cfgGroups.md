@@ -1,5 +1,7 @@
 Side   | Faction           | main group    | group  
 ----   | -------           | ----------    | -----
+West   | BFE               | Infantry      | GLT_BFE_InfSquad
+West   | BFE               | Infantry      | GLT_BFE_InfTeam
 West   | BLU_F             | Air           | GLT_Comanche_Squad_USA
 West   | GLT               | Air           | GLT_A10X2_Squad
 West   | GLT               | Infantry      | GLT_InfSentry
