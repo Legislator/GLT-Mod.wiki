@@ -1,16 +1,27 @@
-1.  [Civilian Ambulance] (#civilian-ambulance)
-2.  [Civilian Bandits] (#civilian-bandits)
-3.  [Civilian Euro] (#civilian-euro)
-4.  [Civilian Funshirts] (#civilian-fun)
-5.  [Civilian Middle East] (#civilian-middle-east)
-6.  [Civilian Police] (#civilian-police)
-7.  [Civilian Survivors] (#civilian-survivors)
-8.  [Middle East Armed] (#middle-east-armed)
-9.  [Soldiers GLT Flecktarn] (#soldiers-glt-flecktarn)
-10. [Soldiers GLT Tropentarn] (#sodliers-glt-tropentarn)
-11.  [Soldiers Ion Inc] (#soldiers-ion)
-12.  [Soldiers Nea Dimokratia] (#soldiers-ndk)
-13.  [Soldiers USA] (#soldiers-usa)
+1.  [BFE+] (#bfe)
+2.  [Civilian Ambulance] (#civilian-ambulance)
+3.  [Civilian Bandits] (#civilian-bandits)
+4.  [Civilian Euro] (#civilian-euro)
+5.  [Civilian Funshirts] (#civilian-fun)
+6.  [Civilian Middle East] (#civilian-middle-east)
+7.  [Civilian Police] (#civilian-police)
+8.  [Civilian Survivors] (#civilian-survivors)
+9.  [Middle East Armed] (#middle-east-armed)
+10.  [Soldiers GLT Flecktarn] (#soldiers-glt-flecktarn)
+11. [Soldiers GLT Tropentarn] (#sodliers-glt-tropentarn)
+12.  [Soldiers Ion Inc] (#soldiers-ion)
+13.  [Soldiers Nea Dimokratia] (#soldiers-ndk)
+14.  [Soldiers USA] (#soldiers-usa)
+
+BFE+
+----
+Path to File: \glt_units_men_bfe\
+
+cfgVehicles               |                 
+-----------               |
+GLT_Medic_BFE             |
+GLT_Rifleman_BFE          |
+GLT_Teamleader_BFE        |
 
 Civilian Ambulance
 ------------------
