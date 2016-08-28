@@ -71,6 +71,7 @@ East   | NDK               | Infantry      | GLT_NDK_InfSquad_Weapons
 East   | NDK               | Infantry      | GLT_NDK_InfTeam
 East   | NDK               | Infantry      | GLT_NDK_InfTeam_AA
 East   | NDK               | Infantry      | GLT_NDK_InfTeam_AT
+East   | OPF_F             | Air           | GLT_CSAT_AirSquadron
 
 Side   | Faction           | main group    | group  
 ----   | -------           | ----------    | -----
