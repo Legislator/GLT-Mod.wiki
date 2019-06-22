@@ -1,6 +1,6 @@
 Index
 -----
-1.  [Items Main] (#items-main)
+1.  [Items Main](#items-main)
 2.  [Items Camping](#items-camping)
 3.  [Items Dead](#items-dead)
 4.  [Items Electronics](#items-electronics)
