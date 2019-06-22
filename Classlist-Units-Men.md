@@ -12,6 +12,7 @@
 12.  [Soldiers Ion Inc](#soldiers-ion)
 13.  [Soldiers Nea Dimokratia](#soldiers-ndk)
 14.  [Soldiers USA](#soldiers-usa)
+15.  [Soldiers Victoria Divina](#soldiers-vid)
 
 BFE+
 ----
@@ -420,3 +421,29 @@ GLT_Ghillie2_USA |
 GLT_Ghillie3_USA |
 GLT_Heavy_Grenadier_USA |
 GLT_Officer_USA |
+
+
+Soldiers Victoria Divina
+------------------------
+Path to File: \glt_units_men_vid\
+
+cfgVehicles                         |       
+-----------                         |
+GLT_Autorifleman_VID | 
+GLT_Engineer_VID | 
+GLT_Grenadier_VID | 
+GLT_Marksman_VID | 
+GLT_Medic_VID | 
+GLT_Officer_VID | 
+GLT_Rifleman_AA_VID | 
+GLT_Rifleman_Exp_VID | 
+GLT_Rifleman_LAT_VID | 
+GLT_Rifleman_VID_Lite | 
+GLT_Rifleman_VID1 |
+GLT_Rifleman_VID2 | 
+GLT_Rifleman_VID3 | 
+GLT_Rifleman_VID4 | 
+GLT_Sniper_Heavy_VID | 
+GLT_Sniper_Light_VID | 
+GLT_Teamleader_VID | 
+
