@@ -12,7 +12,7 @@
 12.  [Soldiers Ion Inc](#soldiers-ion)
 13.  [Soldiers Nea Dimokratia](#soldiers-ndk)
 14.  [Soldiers USA](#soldiers-usa)
-15.  [Soldiers Victoria Divina](#soldiers-vid)
+15.  [Soldiers Victoria Divina](#soldiers-victoria-divina)
 
 BFE+
 ----
